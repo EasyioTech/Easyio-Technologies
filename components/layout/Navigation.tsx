@@ -32,34 +32,18 @@ export default function Navigation() {
     )}>
       <div className="px-5 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Logo Systems */}
-        <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative w-10 h-10 rounded-xl overflow-hidden shadow-md transition-all group-hover:scale-105 border border-zinc-200/50">
-            <Image
-              src="/easyio_logo.png"
-              alt="Easyio Technologies"
-              width={40}
-              height={40}
-              className="w-full h-full object-cover rounded-xl"
-              priority
-            />
-          </div>
-          <div className="flex flex-col leading-none">
-            <span className={cn(
-              "font-bold tracking-tight text-zinc-950 transition-all duration-500",
-              scrolled ? "text-lg md:text-xl" : "text-xl md:text-2xl"
-            )}>
-              Easyio
-            </span>
-            <span 
-              className={cn(
-                "font-cursive text-zinc-500 transition-all duration-500",
-                scrolled ? "text-lg md:text-xl -mt-1" : "text-xl md:text-2xl -mt-1.5"
-              )} 
-              style={{ fontFamily: 'Sacramento, cursive' }}
-            >
-              Technologies
-            </span>
-          </div>
+        <Link href="/" className="flex items-center group">
+          <Image
+            src="/images/easyio_logo_full.png"
+            alt="Easyio Technologies"
+            width={160}
+            height={43}
+            className={cn(
+              "w-auto object-contain transition-all duration-300 group-hover:scale-105 origin-left",
+              scrolled ? "h-8 md:h-9" : "h-9 md:h-10"
+            )}
+            priority
+          />
         </Link>
 
         {/* Desktop Nav - Capsule Style */}
@@ -133,24 +117,14 @@ export default function Navigation() {
             >
               {/* Drawer Header */}
               <div className="flex items-center justify-between px-6 py-5 border-b border-zinc-100">
-                <Link href="/" className="flex items-center gap-2.5 group" onClick={() => setIsOpen(false)}>
-                  <div className="relative w-8 h-8 rounded-lg overflow-hidden shadow-sm border border-zinc-200/50">
-                    <Image
-                      src="/easyio_logo.png"
-                      alt="Easyio Technologies"
-                      width={32}
-                      height={32}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <div className="flex flex-col leading-none">
-                    <span className="font-bold tracking-tight text-zinc-950 text-base">
-                      Easyio
-                    </span>
-                    <span className="font-cursive text-zinc-500 text-base -mt-0.5" style={{ fontFamily: 'Sacramento, cursive' }}>
-                      Technologies
-                    </span>
-                  </div>
+                <Link href="/" className="flex items-center group" onClick={() => setIsOpen(false)}>
+                  <Image
+                    src="/images/easyio_logo_full.png"
+                    alt="Easyio Technologies"
+                    width={140}
+                    height={38}
+                    className="h-8 w-auto object-contain"
+                  />
                 </Link>
                 <button
                   onClick={() => setIsOpen(false)}

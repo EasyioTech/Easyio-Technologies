@@ -1,6 +1,7 @@
 'use client';
 
 import Link from "next/link";
+import Image from "next/image";
 import { Mail, Instagram, Linkedin, Github } from "lucide-react";
 import { footerLinks, siteConfig } from "@/config/site";
 import { m } from "framer-motion";
@@ -9,22 +10,17 @@ export default function Footer() {
   return (
     <footer className="bg-white px-6 py-20 relative overflow-hidden border-t border-zinc-100">
       
-      {/* Interactive Mountain Background SVG */}
-      <m.div 
-        className="absolute bottom-0 left-0 w-full pointer-events-none opacity-20"
-        initial={{ y: 20, opacity: 0 }}
-        whileInView={{ y: 0, opacity: 0.2 }}
-        transition={{ duration: 1.5, ease: "easeOut" }}
-        viewport={{ once: true }}
-      >
-        <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg" className="w-full h-auto text-zinc-300">
-          <path fill="currentColor" fillOpacity="0.5" d="M0,288L48,272C96,256,192,224,288,213.3C384,203,480,213,576,197.3C672,181,768,139,864,138.7C960,139,1056,181,1152,192C1248,203,1344,181,1392,170.7L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-          <path fill="currentColor" fillOpacity="0.3" d="M0,128L60,149.3C120,171,240,213,360,202.7C480,192,600,128,720,112C840,96,960,128,1080,144C1200,160,1320,160,1380,160L1440,160L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path>
-          <path fill="currentColor" fillOpacity="0.8" d="M0,224L80,229.3C160,235,320,245,480,229.3C640,213,800,171,960,149.3C1120,128,1280,128,1360,128L1440,128L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path>
-          {/* Subtle pine trees */}
-          <path fill="currentColor" d="M150,300 L160,270 L170,300 Z M250,310 L265,260 L280,310 Z M1200,310 L1215,260 L1230,310 Z M1050,320 L1060,280 L1070,320 Z"></path>
-        </svg>
-      </m.div>
+      {/* Kashmir Landscape Background Artwork */}
+      <div className="absolute inset-0 pointer-events-none select-none overflow-hidden">
+        <Image
+          src="/footer-image.png"
+          alt="Kashmir Valley landscape background"
+          fill
+          className="object-cover object-bottom opacity-35"
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-white via-white/80 to-transparent" />
+      </div>
 
       <div className="max-w-[1600px] mx-auto relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 mb-20 md:mb-28">
@@ -36,15 +32,15 @@ export default function Footer() {
             viewport={{ once: true }}
             className="lg:col-span-12 xl:col-span-5 flex flex-col items-start text-left"
           >
-            <Link href="/" className="mb-8 group block">
-              <div className="relative">
-                <span className="block text-4xl md:text-5xl font-bold tracking-tight text-zinc-950 leading-none group-hover:scale-105 transition-transform origin-left">
-                  Easyio
-                </span>
-                <span className="block text-3xl md:text-4xl lg:text-5xl font-cursive text-zinc-500 -mt-2 ml-1 low-caps transition-colors" style={{ fontFamily: 'Sacramento, cursive' }}>
-                  Technologies
-                </span>
-              </div>
+            <Link href="/" className="mb-8 group inline-block">
+              <Image
+                src="/images/easyio_logo_full.png"
+                alt="Easyio Technologies"
+                width={220}
+                height={59}
+                className="h-11 sm:h-12 md:h-14 w-auto object-contain transition-transform duration-300 group-hover:scale-105 origin-left"
+                priority
+              />
             </Link>
 
             <p className="text-xl md:text-2xl font-bold text-zinc-600 tracking-tight leading-snug mb-8 max-w-sm">
