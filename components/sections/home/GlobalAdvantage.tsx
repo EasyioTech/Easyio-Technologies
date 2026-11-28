@@ -58,10 +58,10 @@ export default function GlobalAdvantage() {
         {/* Header Section */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-14 md:mb-20">
           <div className="max-w-3xl">
-            {/* Pill Eyebrow */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-zinc-200/90 text-zinc-800 text-xs font-semibold shadow-2xs mb-5">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              <span>Global Engineering Standards</span>
+            <div className="mb-4">
+              <span className="text-xs font-bold tracking-[0.2em] text-zinc-400 uppercase">
+                Engineering Standards
+              </span>
             </div>
             
             <PremiumHeading

@@ -217,9 +217,8 @@ export default function Navigation() {
                   </Link>
                 </div>
 
-                <div className="pt-2 flex items-center justify-center gap-2 text-[10px] font-bold uppercase tracking-[0.25em] text-zinc-400">
-                  <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                  <span>Sopore, Kashmir</span>
+                <div className="pt-2 flex items-center justify-center text-[10px] font-bold uppercase tracking-[0.25em] text-zinc-400">
+                  <span>Sopore &amp; Srinagar, Kashmir</span>
                 </div>
               </div>
             </m.div>

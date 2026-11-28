@@ -12,9 +12,8 @@ export default function LocalAdvantage() {
         
         <div className="flex flex-col lg:flex-row gap-8 lg:gap-24 mb-12 md:mb-24">
           <div className="flex-1 lg:max-w-xl">
-            <div className="flex items-center gap-3 mb-4 md:mb-6">
-              <div className="w-1.5 h-1.5 bg-emerald-500 rounded-full" />
-              <span className="text-[10px] font-black tracking-[0.3em] md:tracking-[0.4em] text-zinc-500 uppercase">Local Partner</span>
+            <div className="mb-4 md:mb-6">
+              <span className="text-xs font-bold tracking-[0.2em] text-zinc-400 uppercase">Regional Engineering Authority</span>
             </div>
             <PremiumHeading 
               text="The Best Tech Company in Kashmir."

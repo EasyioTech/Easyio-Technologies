@@ -10,28 +10,28 @@ export default function MarqueeText() {
         {/* Row 1 - High Contrast Professional (100% Native CSS GPU Marquee) */}
         <div className="flex overflow-hidden">
           <div className="flex animate-marquee whitespace-nowrap will-change-transform">
-            <MarqueeItem text="Engineering" italicText="Excellence" color="text-zinc-950" />
-            <MarqueeItem text="Technical" italicText="Sovereignty" color="text-zinc-950" />
-            <MarqueeItem text="Mission" italicText="Critical" color="text-zinc-950" />
-            <MarqueeItem text="Industrial" italicText="Architecture" color="text-zinc-950" />
-            <MarqueeItem text="Engineering" italicText="Excellence" color="text-zinc-950" />
-            <MarqueeItem text="Technical" italicText="Sovereignty" color="text-zinc-950" />
-            <MarqueeItem text="Mission" italicText="Critical" color="text-zinc-950" />
-            <MarqueeItem text="Industrial" italicText="Architecture" color="text-zinc-950" />
+            <MarqueeItem text="Custom" italicText="Software" color="text-zinc-950" />
+            <MarqueeItem text="Web" italicText="Development" color="text-zinc-950" />
+            <MarqueeItem text="Mobile" italicText="Applications" color="text-zinc-950" />
+            <MarqueeItem text="Cloud" italicText="Architecture" color="text-zinc-950" />
+            <MarqueeItem text="Custom" italicText="Software" color="text-zinc-950" />
+            <MarqueeItem text="Web" italicText="Development" color="text-zinc-950" />
+            <MarqueeItem text="Mobile" italicText="Applications" color="text-zinc-950" />
+            <MarqueeItem text="Cloud" italicText="Architecture" color="text-zinc-950" />
           </div>
         </div>
 
         {/* Row 2 - Subtle Support (Reverse Direction) */}
         <div className="flex overflow-hidden">
           <div className="flex animate-marquee whitespace-nowrap will-change-transform" style={{ animationDirection: 'reverse' }}>
-            <MarqueeItem text="Resilient" italicText="Infrastructure" color="text-zinc-400" />
-            <MarqueeItem text="Adaptive" italicText="Protocols" color="text-zinc-400" />
-            <MarqueeItem text="Future" italicText="Proof" color="text-zinc-400" />
-            <MarqueeItem text="Atomic" italicText="Consistency" color="text-zinc-400" />
-            <MarqueeItem text="Resilient" italicText="Infrastructure" color="text-zinc-400" />
-            <MarqueeItem text="Adaptive" italicText="Protocols" color="text-zinc-400" />
-            <MarqueeItem text="Future" italicText="Proof" color="text-zinc-400" />
-            <MarqueeItem text="Atomic" italicText="Consistency" color="text-zinc-400" />
+            <MarqueeItem text="Enterprise" italicText="ERPs" color="text-zinc-400" />
+            <MarqueeItem text="Modern" italicText="UI/UX" color="text-zinc-400" />
+            <MarqueeItem text="E-Commerce" italicText="Platforms" color="text-zinc-400" />
+            <MarqueeItem text="Offline-First" italicText="Systems" color="text-zinc-400" />
+            <MarqueeItem text="Enterprise" italicText="ERPs" color="text-zinc-400" />
+            <MarqueeItem text="Modern" italicText="UI/UX" color="text-zinc-400" />
+            <MarqueeItem text="E-Commerce" italicText="Platforms" color="text-zinc-400" />
+            <MarqueeItem text="Offline-First" italicText="Systems" color="text-zinc-400" />
           </div>
         </div>
 
@@ -46,7 +46,7 @@ function MarqueeItem({ text, italicText, color }: { text: string; italicText: st
       <span className={`text-4xl md:text-9xl font-bold tracking-tighter ${color}`}>
         {text} <span className="font-serif italic font-medium opacity-90">{italicText}</span>
       </span>
-      <div className={`w-2 h-2 md:w-3 md:h-3 rounded-full ${color === 'text-zinc-950' ? 'bg-emerald-600' : 'bg-zinc-200'}`} />
+      <span className="text-zinc-300 text-2xl md:text-5xl font-light select-none">/</span>
     </div>
   );
 }

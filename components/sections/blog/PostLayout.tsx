@@ -447,8 +447,58 @@ export default function PostLayout({ post, relatedPosts = [] }: PostLayoutProps)
                 </span>
                 <ul className="space-y-1.5 text-zinc-600">
                   <li>
+                    <Link href="/blog/best-digital-marketing-and-seo-company-in-kashmir" className="hover:text-emerald-700 transition-colors">
+                      • Best Digital Marketing & SEO in Kashmir
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/blog/best-mobile-app-development-company-in-jammu-and-kashmir" className="hover:text-emerald-700 transition-colors">
+                      • Mobile App Development in J&K
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/blog/best-hotel-website-designing-and-booking-software-in-kashmir" className="hover:text-emerald-700 transition-colors">
+                      • Hotel & Resort Website Designing
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/blog/best-apple-ca-cold-storage-software-in-kashmir" className="hover:text-emerald-700 transition-colors">
+                      • Apple CA Cold Storage Software
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/blog/best-restaurant-and-cafe-pos-billing-software-in-kashmir" className="hover:text-emerald-700 transition-colors">
+                      • Restaurant & Cafe POS Software
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/blog/best-tech-company-in-jammu-and-kashmir" className="hover:text-emerald-700 transition-colors">
+                      • Best Tech Company in Jammu & Kashmir
+                    </Link>
+                  </li>
+                  <li>
                     <Link href="/blog/best-tech-company-in-kashmir" className="hover:text-emerald-700 transition-colors">
                       • Best Tech Company in Kashmir
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/blog/best-website-designing-in-kashmir" className="hover:text-emerald-700 transition-colors">
+                      • Best Website Designing in Kashmir
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/blog/best-infotech-company-in-kashmir" className="hover:text-emerald-700 transition-colors">
+                      • Best Infotech Company in Kashmir
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/blog/best-designing-in-kashmir" className="hover:text-emerald-700 transition-colors">
+                      • Best Designing in Kashmir
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/blog/best-ecommerce-website-designing-and-development-in-kashmir" className="hover:text-emerald-700 transition-colors">
+                      • Best E-Commerce Website Designing
                     </Link>
                   </li>
                   <li>

@@ -49,12 +49,11 @@ export default function Services() {
     <section className="relative py-14 md:py-40 bg-transparent overflow-hidden mobile-section-content" id="services">
       <div className="max-w-7xl mx-auto px-5 sm:px-6 relative z-10">
         
-        {/* Header Section - Same as Hero Style */}
-        <div className="mb-10 md:mb-32">
-          <div className="flex items-center gap-3 md:gap-4 mb-4 md:mb-10">
-            <div className="w-1.5 h-1.5 rounded-full bg-zinc-950" />
-            <span className="text-[10px] font-black tracking-[0.3em] md:tracking-[0.5em] text-zinc-400 uppercase">
-              What we offer
+        {/* Header Section */}
+        <div className="mb-10 md:mb-24">
+          <div className="mb-4 md:mb-6">
+            <span className="text-xs font-bold tracking-[0.2em] text-zinc-400 uppercase">
+              Core Services
             </span>
           </div>
           <PremiumHeading
@@ -81,10 +80,6 @@ export default function Services() {
                     <h3 className="text-2xl sm:text-4xl md:text-7xl font-black text-zinc-950 tracking-tighter uppercase group-hover:translate-x-2 md:group-hover:translate-x-4 group-hover:text-[var(--hover-color)] transition-all duration-300">
                       {service.title}
                     </h3>
-                    <div 
-                      className="hidden md:block w-3 h-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"
-                      style={{ backgroundColor: 'var(--hover-color)' }}
-                    />
                   </div>
                 </div>
 

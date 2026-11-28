@@ -186,9 +186,8 @@ export default function Protocol() {
         
         {/* Section Header */}
         <div className="mb-12 md:mb-18 flex flex-col items-center text-center">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-zinc-200/90 shadow-2xs mb-4 md:mb-6">
-            <span className="w-2 h-2 rounded-full bg-emerald-600" />
-            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-zinc-700">The Engineering Protocol</span>
+          <div className="mb-4 md:mb-6">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-400">Our Development Process</span>
           </div>
 
           <PremiumHeading 
@@ -263,10 +262,6 @@ export default function Protocol() {
                     )}>
                       {stage.badge}
                     </span>
-                    <div className={cn(
-                      "w-2 h-2 rounded-full transition-colors",
-                      isActive ? "bg-emerald-600" : isPast ? "bg-zinc-800" : "bg-zinc-200"
-                    )} />
                   </div>
                 </button>
               );
@@ -274,23 +269,16 @@ export default function Protocol() {
           </div>
         </div>
 
-        {/* 2. Master Architectural Stage Inspector (Clean Light Studio Deck - High Performance) */}
+        {/* 2. Master Architectural Stage Overview */}
         <div className="relative rounded-[2rem] md:rounded-[3rem] border border-zinc-200/90 bg-white shadow-xl shadow-zinc-950/5 overflow-hidden">
           {/* Studio Bar Header */}
-          <div className="px-6 py-4 border-b border-zinc-100 bg-gradient-to-r from-emerald-50/40 via-yellow-50/30 to-white flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <span className="w-3 h-3 rounded-full bg-red-400/80" />
-              <span className="w-3 h-3 rounded-full bg-amber-400/80" />
-              <span className="w-3 h-3 rounded-full bg-emerald-400/80" />
-              <span className="ml-3 font-mono text-[11px] text-zinc-500 hidden sm:inline-block">
-                easyio://process/phase-{currentStage.id.toLowerCase()}-{currentStage.title.toLowerCase().replace(/\s+/g, '-')}
-              </span>
-            </div>
-
-            <div className="flex items-center gap-2 text-xs font-semibold text-zinc-600">
-              <span className="w-2 h-2 rounded-full bg-emerald-600" />
-              <span>STAGE INSPECTOR</span>
-            </div>
+          <div className="px-6 py-4 border-b border-zinc-100 bg-zinc-50/70 flex items-center justify-between">
+            <span className="font-mono text-xs font-bold text-zinc-800 uppercase tracking-wider">
+              Phase {currentStage.id} — {currentStage.title}
+            </span>
+            <span className="text-xs font-medium text-zinc-500">
+              Deliverables &amp; Roadmap
+            </span>
           </div>
 
           <AnimatePresence mode="wait">
@@ -377,7 +365,7 @@ export default function Protocol() {
                     <div className="flex items-center justify-between pb-4 border-b border-zinc-200 mb-6 font-mono text-xs text-zinc-600">
                       <div className="flex items-center gap-2 font-bold text-zinc-900">
                         <Cpu className="w-4 h-4 text-emerald-700" />
-                        <span>SYSTEM BLUEPRINT // v1.4</span>
+                        <span>System Architecture Blueprint</span>
                       </div>
                       <span className="px-2.5 py-0.5 rounded-full bg-[#FEF9C3] text-zinc-900 font-bold border border-amber-200">
                         READY FOR SPRINT
@@ -433,7 +421,7 @@ export default function Protocol() {
                     <div className="flex items-center justify-between pb-4 border-b border-zinc-200 mb-5 font-mono text-xs text-zinc-600">
                       <div className="flex items-center gap-2 font-bold text-zinc-900">
                         <Terminal className="w-4 h-4 text-emerald-700" />
-                        <span>SPRINT PREVIEW // staging.easyio.tech</span>
+                        <span>Sprint Staging Preview</span>
                       </div>
                       <span className="px-2.5 py-0.5 rounded-full bg-[#FEF9C3] text-zinc-900 font-bold border border-amber-200">
                         2-WEEK SPRINTS

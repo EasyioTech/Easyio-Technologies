@@ -38,9 +38,8 @@ export default function Guarantees() {
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-14 md:mb-20">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-4 border border-emerald-200">
-            <ShieldCheck className="w-4 h-4 text-emerald-600" />
-            <span>Zero-Risk Engineering</span>
+          <div className="mb-4">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-400">Our Client Commitments</span>
           </div>
 
           <PremiumHeading

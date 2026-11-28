@@ -15,12 +15,11 @@ export default function EngineFeatures() {
         {/* Header - Compact */}
         <div className="mb-6 md:mb-8">
           <div className="flex items-center gap-2.5 mb-2.5">
-            <div className="w-1.5 h-1.5 bg-zinc-950" />
-            <span className="text-[10px] font-black tracking-[0.3em] text-zinc-400 uppercase">Engine Capabilities</span>
+            <span className="text-[11px] font-bold tracking-[0.2em] text-zinc-400 uppercase">Core Systems</span>
           </div>
           <PremiumHeading 
-            text="Built for Business."
-            highlightWords={["Business."]}
+            text="Built for Business Growth."
+            highlightWords={["Business", "Growth."]}
             className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tighter text-zinc-950 leading-tight md:leading-none"
           />
         </div>

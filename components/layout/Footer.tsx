@@ -1,13 +1,13 @@
 'use client';
 
 import Link from "next/link";
-import { Mail, ShieldCheck, Globe } from "lucide-react";
+import { Mail, Instagram, Linkedin, Github } from "lucide-react";
 import { footerLinks, siteConfig } from "@/config/site";
 import { m } from "framer-motion";
 
 export default function Footer() {
   return (
-    <footer className="bg-white px-6 py-24 relative overflow-hidden border-t border-zinc-100">
+    <footer className="bg-white px-6 py-20 relative overflow-hidden border-t border-zinc-100">
       
       {/* Interactive Mountain Background SVG */}
       <m.div 
@@ -27,7 +27,7 @@ export default function Footer() {
       </m.div>
 
       <div className="max-w-[1600px] mx-auto relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-24 mb-32">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 mb-20 md:mb-28">
           
           {/* Brand Identity / Logo System */}
           <m.div 
@@ -36,7 +36,7 @@ export default function Footer() {
             viewport={{ once: true }}
             className="lg:col-span-12 xl:col-span-5 flex flex-col items-start text-left"
           >
-            <Link href="/" className="mb-10 group block">
+            <Link href="/" className="mb-8 group block">
               <div className="relative">
                 <span className="block text-4xl md:text-5xl font-bold tracking-tight text-zinc-950 leading-none group-hover:scale-105 transition-transform origin-left">
                   Easyio
@@ -47,9 +47,9 @@ export default function Footer() {
               </div>
             </Link>
 
-            <h2 className="text-2xl md:text-3xl font-bold text-zinc-400 italic uppercase tracking-tight leading-tight mb-12 max-w-sm">
-               Architecting high-performance <span className="text-zinc-950">business systems</span> with absolute precision.
-            </h2>
+            <p className="text-xl md:text-2xl font-bold text-zinc-600 tracking-tight leading-snug mb-8 max-w-sm">
+               Building custom software, web platforms, and mobile applications for ambitious businesses.
+            </p>
 
             <div className="flex flex-col gap-6 w-full">
               <a href={`mailto:${siteConfig.email.contact}`} className="flex items-center gap-4 text-zinc-500 hover:text-zinc-950 transition-colors group">
@@ -62,7 +62,7 @@ export default function Footer() {
           </m.div>
 
           {/* Navigation Systems */}
-          <div className="lg:col-span-12 xl:col-span-7 grid grid-cols-2 md:grid-cols-3 gap-12">
+          <div className="lg:col-span-12 xl:col-span-7 grid grid-cols-2 md:grid-cols-3 gap-10 md:gap-12">
             {Object.entries(footerLinks).map(([key, section], index) => (
                 <m.div 
                   key={key}
@@ -71,15 +71,15 @@ export default function Footer() {
                   viewport={{ once: true }}
                   transition={{ delay: 0.1 * index }}
                 >
-                  <h4 className="text-[11px] font-bold text-zinc-950 uppercase tracking-[0.3em] mb-10">
+                  <h4 className="text-[11px] font-bold text-zinc-950 uppercase tracking-[0.3em] mb-8">
                     {section.title}
                   </h4>
-                  <ul className="space-y-5">
+                  <ul className="space-y-4">
                     {section.links.map((link) => (
                       <li key={link.label}>
-                        <Link href={link.href} className="text-base font-bold text-zinc-400 hover:text-zinc-950 transition-all flex items-center gap-3 group relative w-fit">
-                          <span className="absolute -inset-x-4 -inset-y-1 bg-[#FEF9C3] scale-x-0 group-hover:scale-x-100 transition-transform origin-left -z-10 rounded-lg" />
-                          <span className="uppercase tracking-tight">{link.label}</span>
+                        <Link href={link.href} className="text-sm md:text-base font-bold text-zinc-500 hover:text-zinc-950 transition-all flex items-center gap-3 group relative w-fit">
+                          <span className="absolute -inset-x-3 -inset-y-1 bg-[#FEF9C3] scale-x-0 group-hover:scale-x-100 transition-transform origin-left -z-10 rounded-lg" />
+                          <span className="tracking-tight">{link.label}</span>
                         </Link>
                       </li>
                     ))}
@@ -89,42 +89,53 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Technical Footer Bar */}
+        {/* Bottom Footer Bar */}
         <m.div 
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="pt-12 border-t border-zinc-100 flex flex-col md:flex-row items-center justify-between gap-10 bg-white/50 backdrop-blur-md rounded-3xl px-8 py-6"
+          className="pt-8 border-t border-zinc-200/80 flex flex-col md:flex-row items-center justify-between gap-6"
         >
-            <div className="flex flex-wrap items-center justify-center gap-8 text-zinc-400">
-                <div className="flex items-center gap-2 group hover:text-zinc-950 transition-colors">
-                   <ShieldCheck className="w-4 h-4 text-zinc-950 group-hover:text-emerald-500 transition-colors" />
-                   <span className="text-[10px] font-bold uppercase tracking-widest text-zinc-500">Secure Protocol</span>
-                </div>
-                <div className="flex items-center gap-2 group hover:text-zinc-950 transition-colors">
-                   <Globe className="w-4 h-4 text-emerald-500 group-hover:scale-110 transition-transform" />
-                   <span className="text-[10px] font-bold uppercase tracking-widest text-zinc-500">Global Infrastructure</span>
-                </div>
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 sm:gap-6 text-zinc-500 text-xs font-medium">
+               <span>Sopore &amp; Srinagar, Jammu &amp; Kashmir</span>
+               <span className="text-zinc-300 hidden sm:inline">•</span>
+               <span>{siteConfig.phone}</span>
+               <span className="text-zinc-300 hidden sm:inline">•</span>
+               <span>{siteConfig.email.contact}</span>
             </div>
 
-            <div className="flex flex-col md:items-end gap-3 text-center md:text-right">
-               <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-zinc-400">© 2026 Easyio Technologies // Sovereign Systems</span>
-               <div className="flex items-center justify-center md:justify-end gap-8">
-                  {[
-                    { name: "Twitter", href: siteConfig.links.twitter },
-                    { name: "LinkedIn", href: siteConfig.links.linkedin },
-                    { name: "Github", href: siteConfig.links.github },
-                  ].map((social) => (
-                    <a
-                      key={social.name}
-                      href={social.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[11px] font-bold text-zinc-400 hover:text-zinc-950 transition-colors tracking-widest uppercase hover:bg-zinc-100 px-3 py-1 rounded-md"
-                    >
-                      {social.name}
-                    </a>
-                  ))}
+            <div className="flex flex-col sm:flex-row items-center gap-5 sm:gap-8">
+               <span className="text-xs text-zinc-400 font-medium">
+                 © 2026 Easyio Technologies. All rights reserved.
+               </span>
+               <div className="flex items-center gap-2.5">
+                  <a
+                    href={siteConfig.links.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                    className="w-9 h-9 rounded-full border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-zinc-950 hover:border-zinc-400 hover:bg-zinc-50 transition-all"
+                  >
+                    <Instagram className="w-4 h-4" />
+                  </a>
+                  <a
+                    href={siteConfig.links.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                    className="w-9 h-9 rounded-full border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-zinc-950 hover:border-zinc-400 hover:bg-zinc-50 transition-all"
+                  >
+                    <Linkedin className="w-4 h-4" />
+                  </a>
+                  <a
+                    href={siteConfig.links.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                    className="w-9 h-9 rounded-full border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-zinc-950 hover:border-zinc-400 hover:bg-zinc-50 transition-all"
+                  >
+                    <Github className="w-4 h-4" />
+                  </a>
                </div>
             </div>
         </m.div>

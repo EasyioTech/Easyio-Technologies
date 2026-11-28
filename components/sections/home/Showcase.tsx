@@ -117,9 +117,8 @@ export default function Showcase({ initialProjects = [] }: { initialProjects?: a
       <div className="max-w-7xl mx-auto px-5 sm:px-6 relative z-10">
         <div className="mb-8 flex flex-col justify-between md:mb-20 md:flex-row md:items-end">
           <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 bg-zinc-100 px-3 py-1 rounded-full mb-4 md:mb-6">
-                <div className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                <span className="text-[10px] font-bold uppercase tracking-widest text-zinc-500">Our Portfolio</span>
+            <div className="mb-4 md:mb-6">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-400">Featured Projects</span>
             </div>
             <PremiumHeading 
               text="Recent Work"
@@ -223,8 +222,8 @@ export default function Showcase({ initialProjects = [] }: { initialProjects?: a
 
       {/* Bottom Showcase CTA */}
       <div className="max-w-7xl mx-auto px-5 sm:px-6 mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-zinc-100">
-        <p className="text-xs font-medium text-zinc-500">
-          Want a similar high-performance system engineered for your operations?
+        <p className="text-xs font-medium text-zinc-600">
+          Have a project in mind or looking to build a custom solution for your business?
         </p>
         <div className="flex items-center gap-3">
           <Link
@@ -234,10 +233,10 @@ export default function Showcase({ initialProjects = [] }: { initialProjects?: a
             All Case Studies
           </Link>
           <Link
-            href="/project-estimator"
-            className="px-5 py-2.5 rounded-full bg-zinc-950 text-white text-xs font-bold uppercase tracking-wider hover:bg-emerald-600 transition-all shadow-md"
+            href="/contact"
+            className="px-5 py-2.5 rounded-full bg-zinc-950 text-white text-xs font-bold uppercase tracking-wider hover:bg-zinc-800 transition-all shadow-md"
           >
-            Calculate System Cost &rarr;
+            Discuss Your Project &rarr;
           </Link>
         </div>
       </div>

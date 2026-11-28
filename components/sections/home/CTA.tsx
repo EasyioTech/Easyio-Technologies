@@ -29,11 +29,10 @@ export default function CTA() {
           
           <div className="relative z-10 max-w-3xl mx-auto flex flex-col items-center text-center">
              
-             {/* Tagline - Clean Typographic Eyebrow without capsule */}
+             {/* Tagline - Clean Typographic Eyebrow */}
              <FadeIn delay={0.2}>
-                <div className="flex items-center gap-2.5 mb-4 md:mb-6">
-                   <div className="w-1.5 h-1.5 rounded-full bg-zinc-950" />
-                   <span className="text-[10px] md:text-xs font-mono font-bold uppercase tracking-[0.25em] text-zinc-500">The Best Tech Company in Kashmir</span>
+                <div className="mb-4 md:mb-6">
+                   <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-400">The Best Tech Company in Kashmir</span>
                 </div>
              </FadeIn>
 

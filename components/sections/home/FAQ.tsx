@@ -46,9 +46,8 @@ export default function FAQ() {
           {/* Header */}
           <div className="lg:col-span-5">
              <div className="lg:sticky lg:top-40">
-                <div className="flex items-center gap-3 mb-4 md:mb-8">
-                  <div className="w-1.5 h-1.5 rounded-full bg-zinc-950" />
-                  <span className="text-[10px] md:text-[11px] font-bold uppercase tracking-[0.25em] md:tracking-[0.3em] text-zinc-500">Infrastructure Support</span>
+                <div className="mb-4 md:mb-6">
+                  <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-400">Questions &amp; Answers</span>
                 </div>
                 <PremiumHeading 
                   text="Frequently Asked."
@@ -57,7 +56,7 @@ export default function FAQ() {
                   className="text-3xl sm:text-5xl md:text-8xl font-bold tracking-tighter text-zinc-950 leading-tight md:leading-[0.8] mb-4 md:mb-10"
                 />
                 <p className="text-sm sm:text-base md:text-xl text-zinc-500 max-w-sm leading-relaxed border-l-2 border-zinc-100 pl-4 md:pl-8 font-medium">
-                   Technical parameters and operational protocols for our high-velocity engineering deployments. 
+                   Clear, straightforward answers about how we work, project timelines, and our development process.
                 </p>
              </div>
           </div>
