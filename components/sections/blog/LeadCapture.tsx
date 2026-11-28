@@ -63,7 +63,6 @@ export default function LeadCapture() {
             {/* Top Eyebrow with Social Proof */}
             <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
               <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-zinc-200/80 text-zinc-800 text-xs font-semibold shadow-2xs">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                 <span>Custom Software &bull; Sopore &amp; Srinagar</span>
               </span>
 

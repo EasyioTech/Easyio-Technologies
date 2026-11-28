@@ -247,7 +247,7 @@ export default function CloudInfrastructurePage() {
         <section className="py-24 bg-zinc-950 text-white">
           <div className="max-w-6xl mx-auto px-6">
             <div className="text-center max-w-3xl mx-auto mb-16">
-              <span className="text-xs font-black uppercase tracking-[0.25em] text-emerald-400 mb-3 block">
+              <span className="text-xs font-bold uppercase tracking-[0.25em] text-zinc-400 mb-3 block">
                 Infrastructure Architecture
               </span>
               <h2 className="text-3xl md:text-5xl font-black tracking-tighter mb-6">
@@ -260,13 +260,13 @@ export default function CloudInfrastructurePage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {infrastructurePillars.map((p, idx) => (
-                <div key={idx} className="p-8 rounded-3xl bg-white/5 border border-white/10 hover:border-emerald-400/40 transition-colors flex flex-col justify-between">
+                <div key={idx} className="p-8 rounded-3xl bg-white/5 border border-white/10 hover:border-white/30 transition-colors flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between mb-6">
-                      <div className="w-12 h-12 rounded-2xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-[#1AB896]">
+                      <div className="w-12 h-12 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-white">
                         <p.icon className="w-6 h-6" />
                       </div>
-                      <span className="text-[10px] font-mono font-semibold uppercase tracking-wider text-emerald-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/10">
+                      <span className="text-[10px] font-mono font-semibold uppercase tracking-wider text-zinc-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/10">
                         {p.badge}
                       </span>
                     </div>

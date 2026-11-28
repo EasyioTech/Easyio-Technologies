@@ -138,9 +138,8 @@ export default function ProjectLayout({ project }: ProjectLayoutProps) {
             <div className="flex flex-col gap-8 lg:text-right lg:items-end">
               <div className="space-y-2">
                 <span className="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Deployed Status</span>
-                <p className="text-xs font-black uppercase tracking-widest text-emerald-500 flex items-center gap-2 lg:justify-end">
-                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                   Fully Operational
+                <p className="text-xs font-bold uppercase tracking-wider text-zinc-900 flex items-center gap-2 lg:justify-end">
+                   Production Live
                 </p>
               </div>
               
@@ -151,7 +150,7 @@ export default function ProjectLayout({ project }: ProjectLayoutProps) {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-3 px-8 py-4 bg-zinc-950 dark:bg-white text-white dark:text-black rounded-2xl text-xs font-bold uppercase tracking-[0.2em] hover:scale-105 transition-transform"
                 >
-                  Visit Live Protocol <ExternalLink className="w-4 h-4" />
+                  Visit Live Project <ExternalLink className="w-4 h-4" />
                 </a>
               )}
             </div>

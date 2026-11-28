@@ -69,9 +69,8 @@ export default function FloatingLeadWidget() {
                 <h4 className="text-sm font-bold text-zinc-950 leading-tight">
                   Easyio Engineering
                 </h4>
-                <p className="text-[11px] text-emerald-800 font-semibold flex items-center gap-1.5 mt-0.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-600" />
-                  <span>Online &bull; Sopore &amp; Srinagar</span>
+                <p className="text-[11px] text-zinc-600 font-medium mt-0.5">
+                  Sopore &amp; Srinagar, Kashmir
                 </p>
               </div>
             </div>
@@ -92,27 +91,27 @@ export default function FloatingLeadWidget() {
               className="group flex items-center justify-between w-full py-3 px-4 rounded-2xl bg-zinc-950 hover:bg-zinc-800 text-white font-semibold text-xs transition-all shadow-md active:scale-98"
             >
               <div className="flex items-center gap-2.5">
-                <MessageCircle className="w-4 h-4 text-emerald-400 shrink-0" />
+                <MessageCircle className="w-4 h-4 text-white shrink-0" />
                 <span>Chat on WhatsApp</span>
               </div>
-              <div className="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-white group-hover:bg-[#FEF9C3] group-hover:text-zinc-950 transition-colors">
+              <div className="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-white group-hover:bg-white group-hover:text-zinc-950 transition-colors">
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </div>
             </a>
 
-            {/* Cost Estimator */}
+            {/* Project Scope Request */}
             <Link
-              href="/project-estimator"
+              href="/contact"
               onClick={() => setIsOpen(false)}
               className="group flex items-center justify-between w-full py-3 px-4 rounded-2xl bg-zinc-50 hover:bg-zinc-100/90 border border-zinc-200/80 text-zinc-900 font-semibold text-xs transition-all active:scale-98"
             >
               <div className="flex items-center gap-2.5">
-                <Calculator className="w-4 h-4 text-emerald-700 shrink-0" />
-                <span>Calculate Project Cost</span>
+                <MessageCircle className="w-4 h-4 text-zinc-700 shrink-0" />
+                <span>Request Project Scope</span>
               </div>
-              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-[#FEF9C3] text-zinc-900 border border-amber-200/60">
-                60s
-              </span>
+              <div className="w-6 h-6 rounded-full bg-zinc-200/60 flex items-center justify-center text-zinc-700 group-hover:bg-zinc-950 group-hover:text-white transition-colors">
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </div>
             </Link>
 
             {/* Direct Phone Call */}
@@ -172,7 +171,6 @@ export default function FloatingLeadWidget() {
               <span className="text-xs font-bold tracking-tight text-zinc-950">
                 Chat with team
               </span>
-              <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse" />
             </div>
           </>
         )}

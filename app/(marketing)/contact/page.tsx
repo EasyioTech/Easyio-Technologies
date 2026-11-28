@@ -55,7 +55,6 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-end border-b border-zinc-200/70 pb-14">
             <div>
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-zinc-200/80 mb-6 shadow-2xs">
-                <div className="w-2 h-2 bg-emerald-500 rounded-full" />
                 <span className="text-xs font-semibold text-zinc-700">Start a Project</span>
               </div>
               <PremiumHeading 
@@ -87,19 +86,19 @@ export default function ContactPage() {
               
               <div className="p-7 sm:p-8 bg-zinc-950 rounded-3xl text-white relative overflow-hidden shadow-xl shadow-zinc-950/10">
                 <div className="relative z-10">
-                  <h2 className="text-xs font-mono font-bold text-emerald-400 mb-6 uppercase tracking-widest">
+                  <h2 className="text-xs font-mono font-bold text-zinc-400 mb-6 uppercase tracking-widest">
                     Direct Contact
                   </h2>
                   <div className="space-y-5">
                     <a href={`mailto:${siteConfig.email.contact}`} className="group flex items-center gap-4 text-zinc-200 hover:text-white transition-colors">
-                      <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center group-hover:bg-emerald-500 transition-all border border-white/10 shrink-0">
-                        <Mail className="w-4 h-4" />
+                      <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center group-hover:bg-white/20 transition-all border border-white/10 shrink-0">
+                        <Mail className="w-4 h-4 text-white" />
                       </div>
                       <span className="font-semibold text-sm sm:text-base break-all">{siteConfig.email.contact}</span>
                     </a>
                     <a href={`tel:${siteConfig.phone.replace(/[^0-9+]/g, '')}`} className="group flex items-center gap-4 text-zinc-200 hover:text-white transition-colors">
-                      <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center group-hover:bg-emerald-500 transition-all border border-white/10 shrink-0">
-                        <Phone className="w-4 h-4" />
+                      <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center group-hover:bg-white/20 transition-all border border-white/10 shrink-0">
+                        <Phone className="w-4 h-4 text-white" />
                       </div>
                       <span className="font-semibold text-sm sm:text-base">{siteConfig.phone}</span>
                     </a>
@@ -123,7 +122,7 @@ export default function ContactPage() {
                       href="https://maps.google.com/?q=Easyio+Technologies+Sopore"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 hover:text-emerald-800 transition-colors uppercase tracking-wider"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold text-zinc-900 hover:text-zinc-700 transition-colors uppercase tracking-wider underline underline-offset-4"
                     >
                       <span>Open in Google Maps</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />

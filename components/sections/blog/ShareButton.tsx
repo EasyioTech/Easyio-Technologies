@@ -84,7 +84,7 @@ export default function ShareButton({ title, url }: ShareButtonProps) {
           type="button"
           className="flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold transition-all shadow-xs"
         >
-          <MessageCircle className="w-3.5 h-3.5 text-emerald-400" />
+          <MessageCircle className="w-3.5 h-3.5 text-white" />
           <span>WhatsApp</span>
         </button>
       </div>

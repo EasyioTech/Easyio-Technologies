@@ -49,7 +49,6 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-end">
               <div>
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-50 border border-zinc-200/80 mb-6">
-                  <div className="w-2 h-2 bg-emerald-500 rounded-full" />
                   <span className="text-xs font-semibold text-zinc-700">About Easyio Technologies</span>
                 </div>
                 <PremiumHeading 
@@ -117,7 +116,7 @@ export default function AboutPage() {
                     viewport={{ once: true, margin: "-100px" }}
                     className="p-8 md:p-10 bg-zinc-950 text-white rounded-3xl"
                   >
-                    <span className="text-xs font-mono font-bold text-emerald-400 uppercase tracking-widest mb-3 block">02 / Resilience</span>
+                    <span className="text-xs font-mono font-bold text-zinc-400 uppercase tracking-widest mb-3 block">02 / Resilience</span>
                     <h3 className="text-2xl font-bold text-white mb-3">The Kashmir Advantage</h3>
                     <p className="text-zinc-300 leading-relaxed">
                       Operating from Sopore and Srinagar gives us a unique perspective on building resilient software. We architect systems that work flawlessly under pressure—optimizing for speed, offline capability, and reliability regardless of network conditions.
@@ -206,7 +205,7 @@ export default function AboutPage() {
                   className="p-7 sm:p-8 rounded-3xl bg-zinc-50/70 border border-zinc-200/80 flex gap-5 items-start group hover:bg-white hover:border-zinc-950 transition-all"
                 >
                   <div className="w-12 h-12 shrink-0 rounded-2xl bg-white border border-zinc-200/80 flex items-center justify-center group-hover:bg-zinc-950 transition-colors">
-                    <value.icon className="w-5 h-5 text-zinc-700 group-hover:text-emerald-400 transition-colors" />
+                    <value.icon className="w-5 h-5 text-zinc-700 group-hover:text-white transition-colors" />
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-zinc-950 mb-2">{value.title}</h3>

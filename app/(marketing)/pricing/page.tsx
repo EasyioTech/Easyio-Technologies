@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from "react";
-import { Check, ArrowUpRight, Shield, Zap, Globe, FileCode, Clock, Lock, Sparkles, HelpCircle, IndianRupee, DollarSign, Calculator } from "lucide-react";
+import { Check, ArrowUpRight, Shield, Zap, Globe, FileCode, Clock, Lock, Sparkles, HelpCircle, IndianRupee, DollarSign, MessageCircle } from "lucide-react";
 import PageWrapper from "@/components/layout/PageWrapper";
 import { TextReveal, FadeIn } from "@/components/shared/Animations";
 import { PremiumHeading } from "@/components/shared/PremiumHeading";
@@ -122,7 +122,6 @@ export default function PricingPage() {
           {/* Header */}
           <div className="max-w-4xl mb-16 md:mb-24">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-100 text-zinc-700 text-xs font-bold uppercase tracking-wider mb-6">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
               <span>Transparent Investment Models</span>
             </div>
 
@@ -188,7 +187,7 @@ export default function PricingPage() {
                         <span
                           className={`text-[10px] font-mono font-bold tracking-widest uppercase px-3 py-1 rounded-full ${
                             t.popular
-                              ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
+                              ? 'bg-white/10 text-zinc-200 border border-white/20'
                               : 'bg-zinc-100 text-zinc-500 border border-zinc-200'
                           }`}
                         >
@@ -241,7 +240,7 @@ export default function PricingPage() {
                           <li key={f} className="flex items-start gap-2.5">
                             <Check
                               className={`w-4 h-4 shrink-0 mt-0.5 ${
-                                t.popular ? 'text-emerald-400' : 'text-emerald-600'
+                                t.popular ? 'text-white' : 'text-emerald-600'
                               }`}
                             />
                             <span
@@ -260,7 +259,7 @@ export default function PricingPage() {
                       href={t.ctaHref}
                       className={`w-full h-12 rounded-2xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-all active:scale-98 ${
                         t.popular
-                          ? 'bg-emerald-500 hover:bg-emerald-400 text-zinc-950 shadow-lg'
+                          ? 'bg-white hover:bg-zinc-100 text-zinc-950 shadow-lg'
                           : 'bg-zinc-950 hover:bg-zinc-800 text-white'
                       }`}
                     >
@@ -273,27 +272,27 @@ export default function PricingPage() {
             })}
           </div>
 
-          {/* Interactive Calculator Promotion Banner */}
+          {/* Direct Consultation Banner */}
           <div className="p-8 sm:p-12 rounded-[2.5rem] bg-zinc-50 border border-zinc-200/90 flex flex-col md:flex-row items-center justify-between gap-8 mb-24">
             <div className="flex items-center gap-5">
               <div className="w-14 h-14 rounded-2xl bg-zinc-950 text-white flex items-center justify-center shrink-0 shadow-sm">
-                <Calculator className="w-7 h-7 text-emerald-400" />
+                <MessageCircle className="w-6 h-6 text-white" />
               </div>
               <div>
                 <h3 className="text-xl sm:text-2xl font-black text-zinc-950 tracking-tight">
-                  Need a custom scope or feature breakdown?
+                  Need a custom scope or enterprise quote?
                 </h3>
                 <p className="text-xs sm:text-sm text-zinc-500 mt-1 max-w-lg">
-                  Use our interactive project calculator to select exact modules, databases, integrations, and get an immediate ballpark estimate.
+                  Talk directly with our senior software engineers in Kashmir to architect your specifications and get a tailored milestone roadmap.
                 </p>
               </div>
             </div>
 
             <Link
-              href="/project-estimator"
-              className="h-12 px-7 rounded-full bg-zinc-950 hover:bg-emerald-600 text-white text-xs font-bold uppercase tracking-widest transition-all flex items-center gap-2 shrink-0 shadow-md"
+              href="/contact"
+              className="h-12 px-7 rounded-full bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold uppercase tracking-widest transition-all flex items-center gap-2 shrink-0 shadow-md"
             >
-              <span>Launch Calculator</span>
+              <span>Schedule Consultation</span>
               <ArrowUpRight className="w-4 h-4" />
             </Link>
           </div>

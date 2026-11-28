@@ -132,7 +132,7 @@ export const customComponents = {
         className="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-950 mt-16 mb-6 pb-3 border-b border-zinc-200/80 scroll-mt-28 flex items-center gap-2 group"
         {...props}
       >
-        <span className="text-emerald-500 font-mono text-sm opacity-60">#</span>
+        <span className="text-zinc-400 font-mono text-sm opacity-50">#</span>
         <span>{props.children}</span>
       </h2>
     );

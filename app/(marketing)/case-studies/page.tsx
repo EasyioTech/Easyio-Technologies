@@ -1,4 +1,4 @@
-import { ArrowUpRight, Cpu, Zap, Globe, Shield, Box, Calculator } from "lucide-react";
+import { ArrowUpRight, Cpu, Zap, Globe, Shield, Box, MessageCircle } from "lucide-react";
 import PageWrapper from "@/components/layout/PageWrapper";
 import { FadeIn } from "@/components/shared/Animations";
 import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHeading";
@@ -94,7 +94,6 @@ export default async function CaseStudiesPage() {
           {/* Header */}
           <div className="max-w-3xl mb-14 md:mb-20">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-zinc-200/90 text-zinc-700 text-xs font-semibold shadow-2xs mb-6">
-              <span className="w-2 h-2 rounded-full bg-emerald-500" />
               <span>Selected Deployments</span>
             </div>
 
@@ -126,7 +125,7 @@ export default async function CaseStudiesPage() {
                     <div>
                       <div className="flex justify-between items-center mb-5">
                         <div className="w-10 h-10 rounded-xl bg-zinc-50 border border-zinc-200/80 flex items-center justify-center group-hover:bg-zinc-950 transition-colors">
-                          <Icon className="w-5 h-5 text-zinc-700 group-hover:text-emerald-400 transition-colors" />
+                          <Icon className="w-5 h-5 text-zinc-700 group-hover:text-white transition-colors" />
                         </div>
                         <span className="text-[11px] font-mono font-bold tracking-wider text-emerald-800 bg-emerald-50 border border-emerald-200/70 px-3 py-1 rounded-full">
                           {categoryLabel}
@@ -182,18 +181,20 @@ export default async function CaseStudiesPage() {
               <div className="flex flex-wrap items-center justify-center gap-4">
                 <Link
                   href="/contact"
-                  className="h-12 px-7 rounded-full bg-zinc-950 hover:bg-emerald-600 text-white text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 transition-colors shadow-sm"
+                  className="h-12 px-7 rounded-full bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 transition-colors shadow-sm"
                 >
                   <span>Start a Project</span>
                   <ArrowUpRight className="w-4 h-4" />
                 </Link>
-                <Link
-                  href="/project-estimator"
+                <a
+                  href="https://wa.me/916005659527?text=Hi%20Easyio%2C%20I%20reviewed%20your%20case%20studies%20and%20want%20to%20discuss%20a%20project."
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="h-12 px-6 rounded-full bg-zinc-50 hover:bg-zinc-100 border border-zinc-200 text-zinc-900 text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 transition-colors"
                 >
-                  <Calculator className="w-4 h-4 text-emerald-600" />
-                  <span>Calculate System Cost</span>
-                </Link>
+                  <MessageCircle className="w-4 h-4 text-emerald-600" />
+                  <span>Chat on WhatsApp</span>
+                </a>
               </div>
             </div>
           </FadeIn>

@@ -211,21 +211,21 @@ export default function CustomERPPage() {
             <h2 className="text-3xl md:text-5xl font-black tracking-tighter mb-12 text-center">How We Build Your ERP</h2>
             <div className="space-y-12">
               <div className="flex gap-6">
-                <div className="w-12 h-12 rounded-full bg-zinc-800 text-emerald-400 font-black flex items-center justify-center shrink-0 border border-zinc-700 text-xl">1</div>
+                <div className="w-12 h-12 rounded-full bg-zinc-900 text-white font-bold flex items-center justify-center shrink-0 border border-zinc-700 text-xl">1</div>
                 <div>
                   <h3 className="text-2xl font-bold mb-3">Process Mapping & Audit</h3>
                   <p className="text-zinc-400 leading-relaxed">We don't write a single line of code until we fully understand your business. We map out your existing workflows, identify bottlenecks, and design a digital architecture that streamlines operations.</p>
                 </div>
               </div>
               <div className="flex gap-6">
-                <div className="w-12 h-12 rounded-full bg-zinc-800 text-emerald-400 font-black flex items-center justify-center shrink-0 border border-zinc-700 text-xl">2</div>
+                <div className="w-12 h-12 rounded-full bg-zinc-900 text-white font-bold flex items-center justify-center shrink-0 border border-zinc-700 text-xl">2</div>
                 <div>
                   <h3 className="text-2xl font-bold mb-3">Modular Development</h3>
                   <p className="text-zinc-400 leading-relaxed">We develop the ERP in modules (e.g., Inventory first, then HR). This agile approach allows you to start using parts of the system and seeing ROI while the rest is still being built.</p>
                 </div>
               </div>
               <div className="flex gap-6">
-                <div className="w-12 h-12 rounded-full bg-zinc-800 text-emerald-400 font-black flex items-center justify-center shrink-0 border border-zinc-700 text-xl">3</div>
+                <div className="w-12 h-12 rounded-full bg-zinc-900 text-white font-bold flex items-center justify-center shrink-0 border border-zinc-700 text-xl">3</div>
                 <div>
                   <h3 className="text-2xl font-bold mb-3">Data Migration & Training</h3>
                   <p className="text-zinc-400 leading-relaxed">We safely migrate your historical data from Excel or legacy software into the new secure database. We then conduct comprehensive, on-site training for your staff in Kashmir.</p>

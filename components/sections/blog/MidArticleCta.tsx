@@ -34,7 +34,6 @@ export default function MidArticleCta({
         {/* Top Bar: Eyebrow + Social Proof */}
         <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 border border-zinc-200 text-zinc-800 text-xs font-semibold shadow-2xs">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
             <span>{badge}</span>
           </span>
 

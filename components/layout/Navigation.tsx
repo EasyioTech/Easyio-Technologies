@@ -212,7 +212,7 @@ export default function Navigation() {
                     className="flex items-center justify-center gap-2 py-3 px-3 rounded-xl bg-zinc-950 text-white hover:bg-zinc-800 text-xs font-bold transition-all active:scale-95 shadow-md shadow-zinc-950/10"
                     onClick={() => setIsOpen(false)}
                   >
-                    <MessageSquare className="w-3.5 h-3.5 text-emerald-400" />
+                    <MessageSquare className="w-3.5 h-3.5 text-white" />
                     <span>Contact</span>
                   </Link>
                 </div>
