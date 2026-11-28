@@ -61,8 +61,12 @@ export const footerLinks = {
     title: "Regional & Tech Guides",
     links: [
       { label: "Best Tech Company Kashmir", href: "/blog/best-tech-company-in-kashmir" },
+      { label: "Best Tech Company J&K", href: "/blog/best-tech-company-in-jammu-and-kashmir" },
       { label: "Best Website Designing Kashmir", href: "/blog/best-website-designing-in-kashmir" },
       { label: "Best Infotech Company Kashmir", href: "/blog/best-infotech-company-in-kashmir" },
+      { label: "Best Designing in Kashmir", href: "/blog/best-designing-in-kashmir" },
+      { label: "Best Tech Company Srinagar", href: "/blog/best-tech-company-in-srinagar" },
+      { label: "Best Tech Company Sopore", href: "/software-development-company-in-sopore" },
       { label: "Custom ERP Systems Kashmir", href: "/custom-erp-software-development-kashmir" },
     ],
   },
