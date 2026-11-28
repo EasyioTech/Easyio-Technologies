@@ -62,10 +62,9 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto px-5 sm:px-6">
           {/* Header */}
           <div className="max-w-3xl mb-14 md:mb-20">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-zinc-200/90 text-zinc-700 text-xs font-semibold shadow-2xs mb-6">
-              <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span>Engineering Capabilities</span>
-            </div>
+            <h2 className="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-4">
+              Capabilities &amp; Solutions
+            </h2>
 
             <PremiumHeading
               text="Software engineered for mission-critical operations."

@@ -71,7 +71,7 @@ export default function Navigation() {
             className="hidden sm:flex items-center justify-center h-10 px-4 border border-zinc-200 text-zinc-900 text-xs font-bold uppercase tracking-wider rounded-full hover:bg-zinc-50 transition-all gap-2"
             title="Call Easyio Engineering"
           >
-            <Phone className="w-3.5 h-3.5 text-emerald-600" />
+            <Phone className="w-3.5 h-3.5 text-zinc-700" />
             <span className="font-mono text-zinc-700">{siteConfig.phone}</span>
           </a>
           <Link
@@ -177,7 +177,7 @@ export default function Navigation() {
                     className="flex items-center justify-center gap-2 py-3 px-3 rounded-xl border border-zinc-200 bg-white hover:bg-zinc-50 text-zinc-900 text-xs font-bold transition-all active:scale-95 shadow-sm"
                     onClick={() => setIsOpen(false)}
                   >
-                    <Phone className="w-3.5 h-3.5 text-emerald-600" />
+                    <Phone className="w-3.5 h-3.5 text-zinc-700" />
                     <span>Call Us</span>
                   </Link>
 

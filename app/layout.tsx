@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Geist, Geist_Mono, Instrument_Serif, Sacramento } from "next/font/google";
+import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import { generateMetadata as generateSEOMetadata } from "@/lib/seo";
 import "./globals.css";
 
@@ -19,12 +19,6 @@ const instrumentSerif = Instrument_Serif({
   subsets: ["latin"],
   weight: "400",
   style: ["italic", "normal"],
-});
-
-const sacramento = Sacramento({
-  variable: "--font-cursive",
-  subsets: ["latin"],
-  weight: "400",
 });
 
 export const metadata: Metadata = {
@@ -71,7 +65,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={generateJsonLd(MASTER_SCHEMA)}
         />
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} ${sacramento.variable} antialiased selection:bg-emerald-500/20 selection:text-zinc-950`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} antialiased selection:bg-emerald-500/20 selection:text-zinc-950`}>
         <ThemeProvider
           attribute="class"
           defaultTheme="light"

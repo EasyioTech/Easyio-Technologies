@@ -8,7 +8,7 @@ import { m } from "framer-motion";
 
 export default function Footer() {
   return (
-    <footer className="bg-white px-6 pt-16 pb-12 relative overflow-hidden border-t border-zinc-100">
+    <footer className="px-6 pt-16 pb-12 relative overflow-hidden border-t border-zinc-200/80 bg-zinc-50">
 
       {/* Kashmir Landscape Background Artwork - Crisp, Rich & Vibrant */}
       <div className="absolute inset-0 pointer-events-none select-none overflow-hidden">
@@ -16,11 +16,12 @@ export default function Footer() {
           src="/footer-image.png"
           alt="Kashmir Valley landscape background"
           fill
-          className="object-cover object-bottom opacity-75 sm:opacity-85"
+          className="object-cover object-bottom opacity-90 sm:opacity-95 contrast-[1.05]"
           sizes="100vw"
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-white via-white/50 to-transparent" />
+        {/* Soft atmospheric gradient that lets the blue sky, mountains, and meadow shine through while keeping text crisp */}
+        <div className="absolute inset-0 bg-gradient-to-b from-white/95 via-white/50 to-white/15" />
       </div>
 
       <div className="max-w-[1600px] mx-auto relative z-10">

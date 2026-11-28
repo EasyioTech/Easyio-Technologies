@@ -94,10 +94,10 @@ export default function ContactForm() {
           aria-live="polite"
           className="py-14 px-8 text-center rounded-3xl bg-zinc-50 border border-zinc-200/90 flex flex-col items-center justify-center shadow-xs"
         >
-          <div className="w-14 h-14 rounded-2xl bg-zinc-100 border border-zinc-200 text-zinc-950 flex items-center justify-center mb-5 shadow-xs">
-            <CheckCircle2 className="w-7 h-7 text-emerald-600" />
+          <div className="w-14 h-14 rounded-2xl bg-zinc-950 text-white flex items-center justify-center mb-5 shadow-xs">
+            <CheckCircle2 className="w-7 h-7 text-white" />
           </div>
-          <h3 className="text-2xl font-bold text-zinc-950 mb-2">Inquiry Received!</h3>
+          <h3 className="text-2xl font-bold text-zinc-950 mb-2">Inquiry Received</h3>
           <p className="text-zinc-600 text-sm sm:text-base max-w-md leading-relaxed mb-6">
             Thank you for reaching out. A senior systems engineer will review your project requirements and contact you within <strong>15–30 minutes</strong> during working hours.
           </p>
@@ -106,10 +106,10 @@ export default function ContactForm() {
               href={whatsappDirectUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-all shadow-xs"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold transition-all shadow-xs"
             >
               <MessageCircle className="w-4 h-4 text-white" />
-              <span>Chat on WhatsApp Now</span>
+              <span>Chat on WhatsApp</span>
             </a>
             <button
               type="button"
@@ -129,33 +129,7 @@ export default function ContactForm() {
   }
 
   return (
-    <div className="space-y-8">
-      {/* WhatsApp Reach Banner - Clean, Human, Authentic */}
-      <div className="p-4 sm:p-5 rounded-2xl bg-zinc-50 border border-zinc-200/90 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-        <div className="flex items-center gap-3.5">
-          <div className="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
-            <MessageCircle className="w-5 h-5 text-white" />
-          </div>
-          <div>
-            <div className="text-xs sm:text-sm font-bold text-zinc-950">
-              Need an immediate project response?
-            </div>
-            <p className="text-xs text-zinc-600 mt-0.5">
-              Chat directly with our senior engineering team in Kashmir on WhatsApp.
-            </p>
-          </div>
-        </div>
-        <a
-          href={whatsappDirectUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-all shadow-xs shrink-0 active:scale-98"
-        >
-          <MessageCircle className="w-3.5 h-3.5 text-white" />
-          <span>WhatsApp (+91 60056 59527)</span>
-        </a>
-      </div>
-
+    <div className="space-y-6">
       {submitError && (
         <div
           role="alert"

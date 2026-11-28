@@ -225,7 +225,6 @@ export default function EngineFeatures() {
                     <span className="text-[10px] font-black text-white/90 uppercase tracking-wider">Cloud & DevOps</span>
                   </div>
                   <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-black/20 backdrop-blur-md rounded-md border border-white/10 text-[9px] font-mono font-bold text-white uppercase tracking-widest">
-                    <span className="w-1.5 h-1.5 rounded-sm bg-emerald-300"></span>
                     99.99% Uptime
                   </div>
                 </div>

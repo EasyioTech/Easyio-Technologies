@@ -257,7 +257,6 @@ export default function ProjectEstimator({ className = '' }: { className?: strin
         <div className="px-6 py-6 sm:px-10 sm:py-8 border-b border-zinc-100 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 bg-zinc-50/50">
           <div>
             <div className="flex items-center gap-2 mb-1.5">
-              <span className="w-2 h-2 rounded-full bg-emerald-500" />
               <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-zinc-600">
                 Interactive Project Scope &amp; Cost Engine
               </span>
