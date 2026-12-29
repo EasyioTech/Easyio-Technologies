@@ -24,7 +24,8 @@ export default function JobCard({ job }: JobCardProps) {
         </div>
         
         <Link
-          href={`/careers/${job.id}`}
+          href="/contact"
+          aria-label={`Apply for ${job.title}`}
           className="w-10 h-10 md:w-16 md:h-16 shrink-0 rounded-full border border-zinc-200 dark:border-zinc-800 flex items-center justify-center group-hover:bg-zinc-950 dark:group-hover:bg-white transition-all duration-700"
         >
           <ArrowUpRight className="w-4 h-4 md:w-6 md:h-6 text-zinc-400 group-hover:text-white dark:group-hover:text-black transition-colors" />

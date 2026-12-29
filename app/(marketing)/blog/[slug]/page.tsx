@@ -2,7 +2,7 @@ import { Metadata } from "next";
 
 import { db } from "@/lib/db";
 import { blogPosts } from "@/lib/db/schema";
-import { eq } from "drizzle-orm";
+import { and, eq } from "drizzle-orm";
 import PostLayout from "@/components/sections/blog/PostLayout";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/shared/JsonLd";
@@ -12,7 +12,7 @@ import { getPostBySlug, getBlogPosts } from "@/lib/blog";
 
 export const dynamic = 'force-dynamic';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://easyio.tech';
+import { SITE_URL as siteUrl } from '@/config/site';
 
 function extractFaqs(content: string): { question: string; answer: string }[] {
   const faqSection = content.split(/##\s+Frequently Asked Questions/i)[1];
@@ -45,7 +45,7 @@ function extractFaqs(content: string): { question: string; answer: string }[] {
 // Cached query for individual blog post
 const getBlogPostBySlug = (slug: string) =>
   cacheQuery(
-    () => db.select().from(blogPosts).where(eq(blogPosts.slug, slug)).limit(1),
+    () => db.select().from(blogPosts).where(and(eq(blogPosts.slug, slug), eq(blogPosts.published, 'true'))).limit(1),
     [CACHE_TAGS.BLOG_POST_DETAIL, slug],
     CACHE_DURATION.MEDIUM
   );
@@ -70,7 +70,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const canonical = `${siteUrl}/blog/${post.slug}`;
   const ogImage = post.image || `${siteUrl}/og-image.png`;
   const rawTitle = post.seoTitle || post.title;
-  const pageTitle = rawTitle.toLowerCase().includes("easyio") ? rawTitle : `${rawTitle} | Easyio Technologies`;
+  const pageTitle = rawTitle.toLowerCase().includes("easyio") || rawTitle.length > 50 ? rawTitle : `${rawTitle} | Easyio`;
 
   return {
     title: pageTitle,

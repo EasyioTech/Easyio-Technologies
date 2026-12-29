@@ -56,7 +56,7 @@ export default function Services() {
               Core Services
             </span>
           </div>
-          <PremiumHeading
+          <PremiumHeading as="h2"
             text="Building the next big thing."
             highlightWords={["big", "thing."]}
             className="text-3xl sm:text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter text-zinc-950 leading-tight md:leading-none"

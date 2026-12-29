@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://easyio.tech";
+import { SITE_URL } from "@/config/site";
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 export interface SEOMetadata {
@@ -26,7 +26,7 @@ export function generateMetadata({
 }: SEOMetadata): Metadata {
   // Prevent duplicate brand suffix if title already contains Easyio
   const fullTitle = title.toLowerCase().includes("easyio") ? title : `${title} | Easyio Technologies`;
-  const fullCanonicalUrl = canonicalUrl || `${SITE_URL}`;
+  // No fallback: a page without its own canonical must not claim to be the homepage.
 
   return {
     title: fullTitle,
@@ -36,7 +36,7 @@ export function generateMetadata({
     openGraph: {
       title: fullTitle,
       description,
-      url: fullCanonicalUrl,
+      url: canonicalUrl,
       type: ogType,
       images: [
         {
@@ -57,7 +57,7 @@ export function generateMetadata({
       creator: "@easyiotech",
     },
     alternates: {
-      canonical: fullCanonicalUrl,
+      canonical: canonicalUrl,
     },
     icons: {
       icon: [
@@ -76,9 +76,6 @@ export function generateMetadata({
       "max-image-preview": "large",
       "max-snippet": -1,
       "max-video-preview": -1,
-    },
-    verification: {
-      google: "YOUR_GOOGLE_VERIFICATION_CODE",
     },
     other: {
       "geo.region": "IN-JK",

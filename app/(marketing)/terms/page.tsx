@@ -3,8 +3,9 @@ import PageWrapper from "@/components/layout/PageWrapper";
 import { TextReveal, FadeIn } from "@/components/shared/Animations";
 
 export const metadata = {
-  title: "Terms of Service | Easyio Protocol",
-  description: "Operational terms and technical engagement guidelines for Easyio Engineering lab.",
+  title: "Terms of Service | Easyio Technologies",
+  description: "The terms that apply when you use the Easyio Technologies website and services.",
+  alternates: { canonical: "/terms" },
   keywords: "easyio terms, software development agreement, it services kashmir legal"
 };
 

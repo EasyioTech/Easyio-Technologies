@@ -21,7 +21,7 @@ const blogs = [
   {
     id: "02",
     title: "Best Website Designing in Kashmir: The 2026 High-Conversion Web Engineering Guide",
-    description: "Why 90% of local websites fail, and how modern UI/UX design, sub-second speed, and local SEO generate daily business inquiries.",
+    description: "Why many local websites fail, and how modern UI/UX design, sub-second speed, and local SEO generate daily business inquiries.",
     category: "Web Design",
     author: "Engineering Lead",
     date: "Nov 2026",

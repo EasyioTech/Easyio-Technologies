@@ -1,7 +1,7 @@
 'use client';
 
 import Link from "next/link";
-import { ArrowUpRight, Star, ArrowRight, Activity, Cloud, Database, Layout, Hexagon, Zap } from "lucide-react";
+import { ArrowUpRight, Activity, Cloud, Database, Layout, Hexagon, Zap } from "lucide-react";
 import { FadeIn, Marquee } from "@/components/shared/Animations";
 import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHeading";
 
@@ -20,6 +20,10 @@ export default function Hero() {
       <div className="max-w-[1440px] mx-auto px-5 sm:px-6 relative z-10 text-center">
         <div className="flex flex-col items-center">
           
+          <p className="mb-4 text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-emerald-700">
+            Software &amp; web development company in Kashmir
+          </p>
+
           <PremiumHeading 
             text="Building products people actually love"
             highlightWords={["products", "love"]}
@@ -28,8 +32,8 @@ export default function Hero() {
 
           <PremiumSubheading 
             delay={0.6}
-            text="We design and build clean, scalable digital products. From mvps to global scale, we're the partner you need to move faster."
-            className="text-zinc-400 text-sm sm:text-base md:text-xl font-medium max-w-xl mx-auto mb-8 md:mb-12 leading-relaxed md:leading-tight"
+            text="A software company in Sopore and Srinagar, Kashmir. We build websites, mobile apps and ERP software that help businesses move faster."
+            className="text-zinc-500 text-sm sm:text-base md:text-xl font-medium max-w-xl mx-auto mb-8 md:mb-12 leading-relaxed md:leading-tight"
           />
 
           <FadeIn delay={0.4}>
@@ -53,14 +57,8 @@ export default function Hero() {
                   ))}
                 </div>
                 <div>
-                  <div className="flex items-center gap-0.5 mb-0.5">
-                    {[1, 2, 3, 4].map((i) => (
-                      <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-                    ))}
-                    <Star className="w-3.5 h-3.5 text-zinc-200 fill-zinc-200" />
-                  </div>
                   <p className="text-[11px] font-medium text-zinc-500 uppercase tracking-wider">
-                    Trusted by 1000+ clients
+                    Trusted by 100+ clients
                   </p>
                 </div>
               </div>
@@ -73,28 +71,31 @@ export default function Hero() {
       <div className="w-full mt-10 pt-10 pb-12 overflow-hidden border-t border-zinc-100">
         <div className="max-w-7xl mx-auto px-6 mb-8">
           <p className="text-center text-[10px] font-black text-zinc-300 uppercase tracking-[0.4em]">
-            Trusted by innovative startups and fast-growing teams
+            Products we have built
           </p>
         </div>
         <div className="w-full opacity-60 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-700">
           <Marquee className="h-12 md:h-16" speed={30}>
             <div className="flex items-center">
-              <LogoItem name="FlowBank" icon={<Layout className="w-5 h-5" />} />
+              <LogoItem name="OruPos" icon={<Layout className="w-5 h-5" />} />
             </div>
             <div className="flex items-center">
-              <LogoItem name="DataGrid" icon={<Database className="w-5 h-5" />} />
+              <LogoItem name="Oru ERP" icon={<Database className="w-5 h-5" />} />
             </div>
             <div className="flex items-center">
-              <LogoItem name="Nexus" icon={<Hexagon className="w-5 h-5" />} />
+              <LogoItem name="OruLabs" icon={<Hexagon className="w-5 h-5" />} />
             </div>
             <div className="flex items-center">
-              <LogoItem name="CloudNine" icon={<Cloud className="w-5 h-5" />} />
+              <LogoItem name="Get Oru" icon={<Cloud className="w-5 h-5" />} />
             </div>
             <div className="flex items-center">
-              <LogoItem name="Pulse" icon={<Activity className="w-5 h-5" />} />
+              <LogoItem name="Archly" icon={<Activity className="w-5 h-5" />} />
             </div>
             <div className="flex items-center">
-              <LogoItem name="Apex" icon={<Zap className="w-5 h-5" />} />
+              <LogoItem name="Check402" icon={<Zap className="w-5 h-5" />} />
+            </div>
+            <div className="flex items-center">
+              <LogoItem name="OruTest" icon={<Layout className="w-5 h-5" />} />
             </div>
           </Marquee>
         </div>

@@ -6,6 +6,7 @@ import { blogPosts } from '@/lib/db/schema';
 import { eq, desc } from 'drizzle-orm';
 import { z } from 'zod';
 import { CACHE_TAGS } from '@/lib/cache';
+import { requireAdmin } from '@/lib/auth';
 
 const blogSchema = z.object({
   title: z.string().min(2, 'Title is too short'),
@@ -25,6 +26,7 @@ const blogSchema = z.object({
 });
 
 export async function getBlogPost(id: string) {
+  await requireAdmin();
   try {
     const [post] = await db.select().from(blogPosts).where(eq(blogPosts.id, id)).limit(1);
     return post || null;
@@ -34,6 +36,7 @@ export async function getBlogPost(id: string) {
 }
 
 export async function createBlogPost(data: z.infer<typeof blogSchema>) {
+  await requireAdmin();
   try {
     const validatedData = blogSchema.parse(data);
     const now = new Date();
@@ -56,6 +59,7 @@ export async function createBlogPost(data: z.infer<typeof blogSchema>) {
 }
 
 export async function updateBlogPost(id: string, data: Partial<z.infer<typeof blogSchema>>) {
+  await requireAdmin();
   try {
     const updateData: any = {
       ...data,
@@ -84,6 +88,7 @@ export async function updateBlogPost(id: string, data: Partial<z.infer<typeof bl
 }
 
 export async function deleteBlogPost(id: string) {
+  await requireAdmin();
   try {
     await db.delete(blogPosts).where(eq(blogPosts.id, id));
 
@@ -110,6 +115,7 @@ export async function getPublishedBlogPosts() {
 }
 
 export async function getBlogPostBySlug(slug: string) {
+  await requireAdmin();
   try {
     const [post] = await db
       .select()

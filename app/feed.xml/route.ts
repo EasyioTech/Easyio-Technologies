@@ -1,8 +1,9 @@
+import { SITE_URL } from "@/config/site";
 import { getBlogPosts } from "@/lib/blog";
 
 export async function GET() {
   const posts = getBlogPosts();
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://easyio.tech";
+  const baseUrl = SITE_URL;
   
   const rssElements = posts.map((post) => `
     <item>

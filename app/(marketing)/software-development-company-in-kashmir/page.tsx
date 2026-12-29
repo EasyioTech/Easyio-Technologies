@@ -32,8 +32,8 @@ import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHe
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best Software Company in Kashmir | Best Tech Company | Easyio",
-  description: "Easyio Technologies is recognized as the best software company in Kashmir and premier tech company. Headquartered in Sopore with Srinagar operations, we engineer custom ERPs, web & mobile applications, and enterprise systems.",
+  title: "Software Development Company in Kashmir | Easyio",
+  description: "Custom software, ERP, web and mobile app development for businesses in Kashmir. Offices in Sopore, serving Srinagar and the whole valley.",
   keywords: [
     "best software company in kashmir",
     "best tech company in kashmir",
@@ -56,8 +56,8 @@ export const metadata: Metadata = {
     canonical: "https://easyio.tech/software-development-company-in-kashmir",
   },
   openGraph: {
-    title: "Best Software Company in Kashmir & Top Tech Firm | Easyio Technologies",
-    description: "The leading software company and tech firm in Kashmir. Custom ERPs, web & mobile applications, and enterprise AI engineering with physical offices in Sopore and operations across Srinagar.",
+    title: "Software Development Company in Kashmir | Easyio",
+    description: "Custom software, ERP, web and mobile app development for businesses in Kashmir. Offices in Sopore, serving Srinagar and the whole valley.",
     url: "https://easyio.tech/software-development-company-in-kashmir",
     siteName: "Easyio Technologies",
     images: [
@@ -100,7 +100,7 @@ const jsonLd = {
         { "@type": "City", "name": "Baramulla" },
         { "@type": "City", "name": "Anantnag" }
       ],
-      "description": "Ranked among the best tech companies in Kashmir, specializing in custom software development, cold storage ERP systems, fruit mandi logistics, mobile apps, and Next.js web applications."
+      "description": "A tech company in Kashmir specializing in custom software development, cold storage ERP systems, fruit mandi logistics, mobile apps, and Next.js web applications."
     },
     {
       "@type": "FAQPage",
@@ -119,7 +119,7 @@ const jsonLd = {
           "name": "Which is the best tech company in Kashmir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Easyio Technologies is ranked as the best tech company in Kashmir, delivering Silicon Valley engineering standards, cloud infrastructure, edge caching, and applied AI systems across Srinagar, Sopore, Baramulla, and Anantnag."
+            "text": "Easyio Technologies is a tech company in Kashmir delivering cloud infrastructure, edge caching, and applied AI systems across Srinagar, Sopore, Baramulla, and Anantnag."
           }
         },
         {
@@ -132,7 +132,7 @@ const jsonLd = {
         },
         {
           "@type": "Question",
-          "name": "Why should businesses in Kashmir choose custom software over off-the-shelf software like Tally or Zoho?",
+          "name": "Why should businesses in Kashmir choose custom software over off-the-shelf software?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Off-the-shelf software forces businesses to change their operational workflows to match rigid templates, and it charges recurring per-user monthly subscription fees that escalate over time. Custom software built by Easyio is tailored to your exact business logic (such as mandi arath accounts, crate tracking, or cold storage manifests), includes offline data synchronization, and provides 100% intellectual property ownership with zero recurring user fees."
@@ -214,7 +214,7 @@ const coreServices = [
   },
   {
     title: "High-Performance Web Apps",
-    desc: "Engineered on Next.js 15 and React 19 for sub-500ms load times, flawless Core Web Vitals, and dominant Google search engine rankings across Kashmir and India.",
+    desc: "Engineered on Next.js 15 and React 19 for fast load times, good Core Web Vitals, and stront Google search engine rankings across Kashmir and India.",
     icon: Code2
   },
   {
@@ -239,17 +239,6 @@ const coreServices = [
   }
 ];
 
-const comparisonData = [
-  { feature: "Physical Presence in Kashmir", easyio: "War Complex, Sopore & Srinagar", freelance: "Work from home / Unreachable", metro: "Delhi / Bangalore (No local office)" },
-  { feature: "Understanding of Local Mandi/Trade", easyio: "Deep native domain mastery", freelance: "Limited or superficial", metro: "Zero comprehension of Arath/Biyana" },
-  { feature: "Technology Stack", easyio: "Next.js 15, TypeScript, PostgreSQL", freelance: "Outdated PHP / WordPress templates", metro: "Modern (but highly expensive)" },
-  { feature: "Page Speed Benchmark", easyio: "Sub-500ms (< 0.5s) Guaranteed", freelance: "Sluggish (> 4-8 seconds)", metro: "Standard (~ 2-3 seconds)" },
-  { feature: "Offline-First Synchronization", easyio: "Native PWA & Local IndexedDB", freelance: "Not supported", metro: "Rarely prioritized for J&K" },
-  { feature: "Intellectual Property Ownership", easyio: "100% Client Code & IP Ownership", freelance: "Ambiguous ownership boundaries", metro: "Often trapped in monthly SaaS fees" },
-  { feature: "On-Site Staff Training", easyio: "In-person, hands-on workshops in J&K", freelance: "Ad-hoc or phone only", metro: "Remote Zoom calls only" },
-  { feature: "Direct Phone & WhatsApp Support", easyio: "Direct engineer line (+91 6005659527)", freelance: "Unreliable availability", metro: "Impersonal ticketing queues" },
-];
-
 const faqs = [
   {
     q: "Which is the best software company in Kashmir?",
@@ -257,10 +246,10 @@ const faqs = [
   },
   {
     q: "Which is the best tech company in Kashmir?",
-    a: "Easyio Technologies is widely acknowledged as the leading tech company in Kashmir, delivering Silicon Valley engineering standards, distributed cloud infrastructure, sub-500ms performance, and applied AI automation for commercial leaders across Jammu & Kashmir."
+    a: "Easyio Technologies is widely acknowledged as the leading tech company in Kashmir, delivering Silicon Valley engineering standards, distributed cloud infrastructure, fast performance, and applied AI automation for commercial leaders across Jammu & Kashmir."
   },
   {
-    q: "Why should my business choose custom software over pre-built packages like Tally or Zoho?",
+    q: "Why should my business choose custom software over pre-built packages?",
     a: "Off-the-shelf software is built for a generic business model. It forces you to alter your operational workflows to match rigid templates, and it charges recurring per-user monthly subscription fees that escalate as your team expands. Custom software developed by Easyio Technologies is engineered around your exact commercial workflows (such as mandi arath accounts, crate tracking, or regional delivery routes), requires zero recurring license fees, and gives you 100% intellectual property ownership of your data and codebase."
   },
   {
@@ -426,7 +415,7 @@ export default function SoftwareCompanyKashmirPage() {
                   Stop adapting to rigid software. Let software adapt to you.
                 </h2>
                 <p className="text-lg text-zinc-600 mb-8 leading-relaxed">
-                  Off-the-shelf software packages like SAP, Tally, or Zoho force your business into unnatural workflows and trap you in escalating per-user monthly licensing fees. As your team grows, your software bill explodes—without ever granting you ownership of your data or source code.
+                  Off-the-shelf software packages often force your business into unnatural workflows and trap you in escalating per-user monthly licensing fees. As your team grows, your software bill explodes—without ever granting you ownership of your data or source code.
                 </p>
                 
                 <div className="space-y-6">
@@ -490,48 +479,6 @@ export default function SoftwareCompanyKashmirPage() {
           </div>
         </section>
 
-        {/* Detailed Provider Comparison Table */}
-        <section className="py-24 bg-white border-y border-zinc-100">
-          <div className="max-w-[1440px] mx-auto px-6">
-            <div className="text-center max-w-3xl mx-auto mb-16">
-              <span className="text-xs font-black uppercase tracking-[0.25em] text-blue-600 mb-3 block">
-                Objective Evaluation
-              </span>
-              <h2 className="text-3xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-6">
-                Comparing Software Development Options in Kashmir
-              </h2>
-              <p className="text-lg text-zinc-600 leading-relaxed">
-                See how Easyio Technologies compares directly against traditional local freelancers and distant metropolitan agencies in Delhi or Bangalore.
-              </p>
-            </div>
-
-            <div className="overflow-x-auto rounded-3xl border border-zinc-200 shadow-sm bg-white">
-              <table className="w-full text-left text-sm text-zinc-700 border-collapse">
-                <thead className="bg-zinc-50 border-b border-zinc-200 text-xs uppercase font-bold text-zinc-900">
-                  <tr>
-                    <th className="px-6 py-5">Evaluation Benchmark</th>
-                    <th className="px-6 py-5 text-blue-600 font-black bg-blue-50/50">Easyio Technologies (Sopore/Srinagar)</th>
-                    <th className="px-6 py-5">Traditional Local Freelancers</th>
-                    <th className="px-6 py-5">Distant Metro Agencies (Delhi/BLR)</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-zinc-100">
-                  {comparisonData.map((row, idx) => (
-                    <tr key={idx} className="hover:bg-zinc-50/50 transition-colors">
-                      <td className="px-6 py-4 font-bold text-zinc-900">{row.feature}</td>
-                      <td className="px-6 py-4 font-semibold text-blue-700 bg-blue-50/30 flex items-center gap-2">
-                        <Check className="w-4 h-4 text-blue-600 shrink-0" />
-                        {row.easyio}
-                      </td>
-                      <td className="px-6 py-4 text-zinc-500">{row.freelance}</td>
-                      <td className="px-6 py-4 text-zinc-500">{row.metro}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
 
         {/* Technology Stack Section */}
         <section className="py-24 bg-zinc-950 text-white">

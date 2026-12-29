@@ -3,8 +3,9 @@ import PageWrapper from "@/components/layout/PageWrapper";
 import { TextReveal, FadeIn } from "@/components/shared/Animations";
 
 export const metadata = {
-  title: "Changelog | Easyio Pulse",
-  description: "Operational updates and architectural breakthroughs from the Easyio frontier lab.",
+  title: "Product Changelog | Easyio Technologies",
+  description: "Recent updates from the Easyio Technologies engineering team.",
+  alternates: { canonical: "/changelog" },
   keywords: "easyio updates, software changelog, technical breakthroughs, srinagar tech updates"
 };
 

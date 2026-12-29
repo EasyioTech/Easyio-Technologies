@@ -87,12 +87,12 @@ const stages: Stage[] = [
     description: "We subject every transaction, API route, and edge case to automated security scans, query profiling, and high-concurrency load testing before release.",
     deliverables: [
       "Bank-Grade Security & Auth Audit",
-      "Lighthouse 95+ Performance Tuning",
-      "Sub-100ms API Latency Validation",
+      "Lighthouse Performance Tuning",
+      "API Response Time Checks",
       "Cross-Device & Browser Verification"
     ],
     metrics: [
-      { label: "Lighthouse Score", value: "98+" },
+      { label: "Lighthouse Score", value: "90+" },
       { label: "Security Risk", value: "Zero" }
     ],
     icon: ShieldCheck
@@ -113,7 +113,7 @@ const stages: Stage[] = [
     ],
     metrics: [
       { label: "IP Ownership", value: "100%" },
-      { label: "Uptime SLA", value: "99.99%" }
+      { label: "Uptime SLA", value: "99.9%" }
     ],
     icon: Rocket
   }

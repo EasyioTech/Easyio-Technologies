@@ -23,8 +23,8 @@ import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHe
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Enterprise-Grade Software Systems | Easyio Technologies",
-  description: "Bespoke enterprise software, microservice orchestration, and mission-critical business systems engineered for extreme operational scale with zero downtime.",
+  title: "Enterprise Software Development | Easyio Technologies",
+  description: "Business software for larger operations: connected, reliable systems that keep working as you grow.",
   alternates: {
     canonical: "https://easyio.tech/enterprise-software-systems",
   },
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
     "easyio enterprise systems"
   ],
   openGraph: {
-    title: "Enterprise-Grade Software Systems | Easyio Technologies",
-    description: "Building smart, scalable software that solves complex business operations with high throughput, ACID compliance, and zero technical debt.",
+    title: "Enterprise Software Development | Easyio Technologies",
+    description: "Business software for larger operations: connected, reliable systems that keep working as you grow.",
     url: "https://easyio.tech/enterprise-software-systems",
     siteName: "Easyio Technologies",
     images: [
@@ -120,7 +120,7 @@ const capabilities = [
 const faqs = [
   {
     q: "What differentiates an enterprise-grade software system from standard business software?",
-    a: "Standard business software is typically a one-size-fits-all package (like generic Tally or off-the-shelf SaaS) that forces you to alter your business processes to fit its rigid templates. Enterprise-grade software systems engineered by Easyio are tailored to your exact operational logic, built on resilient microservices, feature high-throughput database design, survive network outages, and grant your business 100% intellectual property ownership."
+    a: "Standard business software is typically a one-size-fits-all package (like generic off-the-shelf SaaS) that forces you to alter your business processes to fit its rigid templates. Enterprise-grade software systems engineered by Easyio are tailored to your exact operational logic, built on resilient microservices, feature high-throughput database design, survive network outages, and grant your business 100% intellectual property ownership."
   },
   {
     q: "How does Easyio ensure that enterprise systems don't experience downtime during peak traffic?",
@@ -217,7 +217,7 @@ export default function EnterpriseSoftwareSystemsPage() {
                   Generic software forces you to compromise. We build software that fits your exact workflow.
                 </h2>
                 <p className="text-lg text-zinc-600 mb-6 leading-relaxed">
-                  Most organizations hit a plateau when attempting to scale with generic accounting software or disconnected spreadsheets. Traditional ERPs like SAP or NetSuite cost millions, require years of consulting, and fail to accommodate real-world trade dynamics.
+                  Most organizations hit a plateau when attempting to scale with generic accounting software or disconnected spreadsheets. Large off-the-shelf ERPs can cost millions, require years of consulting, and fail to accommodate real-world trade dynamics.
                 </p>
                 <p className="text-lg text-zinc-600 mb-8 leading-relaxed">
                   Easyio Technologies builds custom enterprise software from the ground up. Whether you manage thousands of agricultural consignment accounts, multi-warehouse wholesale distribution, or private healthcare diagnostics, our systems match your operational reality down to the smallest detail.

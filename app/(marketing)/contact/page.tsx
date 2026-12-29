@@ -6,8 +6,8 @@ import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHe
 import { generateMetadata, generateJsonLd } from "@/lib/seo";
 
 export const metadata = generateMetadata({
-  title: "Contact Easyio Technologies | Software Lab in Sopore & Kashmir",
-  description: "Get in touch with Easyio Technologies for custom software engineering, enterprise ERP architecture, mobile applications, and tech consulting in Sopore, Srinagar, and across Kashmir.",
+  title: "Contact Easyio Technologies | Sopore, Kashmir",
+  description: "Call or message Easyio Technologies about a website, app or software project. Office in Sopore, serving all of Kashmir.",
   canonicalUrl: "https://easyio.tech/contact",
   keywords: [
     "Easyio Technologies contact",

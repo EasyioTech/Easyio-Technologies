@@ -18,7 +18,7 @@ export async function sendContactEmail(data: {
     }
 
     const result = await resend.emails.send({
-      from: 'contact@easyiotech.com',
+      from: 'contact@easyio.tech',
       to: 'contact@easyio.tech',
       replyTo: data.email,
       subject: `New contact from ${data.name}${data.service ? ` [${data.service}]` : ''}`,
@@ -58,7 +58,7 @@ export async function sendWaitlistEmail(data: {
     }
 
     const result = await resend.emails.send({
-      from: 'waitlist@easyiotech.com',
+      from: 'waitlist@easyio.tech',
       to: data.email,
       subject: 'Welcome to Easyio Technologies',
       html: `

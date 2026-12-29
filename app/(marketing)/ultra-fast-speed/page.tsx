@@ -22,8 +22,8 @@ import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHe
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Ultra-Fast Speed & Performance Engineering | Sub-Millisecond Latency | Easyio",
-  description: "We eliminate latency at the protocol and runtime level. Sub-500ms page loads, global edge caching, and optimized database queries engineered by Easyio Technologies.",
+  title: "Website Speed Optimization Services | Easyio",
+  description: "Make your website and app load faster with better caching, leaner code and tuned database queries.",
   alternates: {
     canonical: "https://easyio.tech/ultra-fast-speed",
   },
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
     "easyio performance engineering"
   ],
   openGraph: {
-    title: "Ultra-Fast Speed & Performance Engineering | Easyio Technologies",
-    description: "Sub-millisecond data delivery for instant, seamless user experiences. Next.js 15, edge caching, and database query tuning.",
+    title: "Website Speed Optimization Services | Easyio",
+    description: "Make your website and app load faster with better caching, leaner code and tuned database queries.",
     url: "https://easyio.tech/ultra-fast-speed",
     siteName: "Easyio Technologies",
     images: [
@@ -69,15 +69,15 @@ const jsonLd = {
 const performancePillars = [
   {
     title: "Edge Network Distribution",
-    desc: "Static assets, rendered HTML, and cached API responses are distributed across 300+ global edge nodes. Content is served from data centers physically closest to your user, dropping Time-to-First-Byte (TTFB) to under 40 milliseconds.",
+    desc: "Static assets, rendered HTML, and cached API responses are distributed across 300+ global edge nodes. Content is served from data centers physically closest to your user, keeping Time-to-First-Byte (TTFB) low.",
     icon: Globe,
-    badge: "< 40ms TTFB"
+    badge: "Low TTFB"
   },
   {
     title: "Zero-Jank React Server Components",
     desc: "By moving heavy computing and database fetching to the server with Next.js 15, we eliminate mega-byte JavaScript bundles. Clients download only lightweight, pre-rendered HTML and CSS.",
     icon: Cpu,
-    badge: "99+ Lighthouse"
+    badge: "90+ Lighthouse"
   },
   {
     title: "Microsecond In-Memory Caching",
@@ -95,24 +95,24 @@ const performancePillars = [
 
 const businessImpacts = [
   {
-    metric: "+32%",
+    metric: "Sales",
     title: "Higher Conversion Rates",
-    desc: "Every 100-millisecond reduction in checkout load time directly correlates with measurable sales increases for e-commerce and B2B lead generation."
+    desc: "Faster checkout pages help increase sales for e-commerce and B2B lead generation."
   },
   {
-    metric: "-65%",
-    title: "Lower Mobile Bounce Rates",
-    desc: "Over 53% of mobile users abandon a website that takes more than 3 seconds to load. Our sub-500ms loads keep visitors engaged from the first click."
+    metric: "Visits",
+    title: "Fewer Visitors Lost",
+    desc: "Over 53% of mobile users abandon a website that takes more than 3 seconds to load. Fast loading keeps visitors engaged from the first click."
   },
   {
-    metric: "#1",
-    title: "Dominant Google SEO Rankings",
+    metric: "Search",
+    title: "Stronger Search Visibility",
     desc: "Google's search algorithm heavily prioritizes Core Web Vitals (LCP, INP, CLS). Fast sites rank higher than slow competitors with identical content."
   },
   {
-    metric: "-50%",
+    metric: "Costs",
     title: "Reduced Server Bandwidth Costs",
-    desc: "Intelligent edge caching absorbs over 85% of traffic before requests ever touch your origin server, drastically cutting cloud computing overhead."
+    desc: "Intelligent edge caching absorbs much of the traffic before requests ever touch your origin server, drastically cutting cloud computing overhead."
   }
 ];
 
@@ -122,7 +122,7 @@ const faqs = [
     a: "Speed directly impacts both revenue and visibility. Users expect websites and apps to respond instantaneously. Slow sites frustrate users, lower conversion rates, and cause high bounce rates on mobile devices. Furthermore, Google's search algorithm strictly penalizes slow sites in search results."
   },
   {
-    q: "How does Easyio achieve sub-500ms load times when other agencies' sites take 5-8 seconds?",
+    q: "How does Easyio achieve fast load times when other agencies' sites take 5-8 seconds?",
     a: "Most traditional agencies build on bloated WordPress themes loaded with dozens of plugins and uncompressed assets. Easyio writes custom code using Next.js 15, React 19, TypeScript, and TailwindCSS. We use server components, edge caching, and optimized database queries to deliver lean, instantaneous experiences."
   },
   {
@@ -157,7 +157,7 @@ export default function UltraFastSpeedPage() {
 
               <PremiumSubheading 
                 delay={0.2}
-                text="We eliminate latency at the protocol and runtime level. Sub-500ms page loads, global edge distribution, and microsecond query caching engineered to maximize user engagement and Google search rankings."
+                text="We eliminate latency at the protocol and runtime level. Fast page loads, global edge distribution, and microsecond query caching engineered to maximize user engagement and Google search rankings."
                 className="text-zinc-600 text-base md:text-xl max-w-3xl leading-relaxed font-medium mb-12"
               />
               

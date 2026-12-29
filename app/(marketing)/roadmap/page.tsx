@@ -3,8 +3,9 @@ import PageWrapper from "@/components/layout/PageWrapper";
 import { TextReveal, FadeIn } from "@/components/shared/Animations";
 
 export const metadata = {
-  title: "Roadmap | Future Nodes",
-  description: "The architectural trajectory of Easyio. Scaling sovereign engineering across the regional and international landscape.",
+  title: "Company Roadmap | Easyio Technologies",
+  description: "Where Easyio Technologies is heading: our plans for software, AI and cloud services.",
+  alternates: { canonical: "/roadmap" },
   keywords: "easyio roadmap, software future kashmir, tech vision srinagar, AI roadmap india"
 };
 

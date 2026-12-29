@@ -5,8 +5,9 @@ import PageWrapper from "@/components/layout/PageWrapper";
 import { TextReveal, FadeIn } from "@/components/shared/Animations";
 
 export const metadata = {
-  title: "Careers | Easyio Frontier",
-  description: "Join the elite engineering signal at Easyio. We are recruiting architects for the next generation of sovereign software.",
+  title: "Careers at Easyio Technologies | Software Jobs in Kashmir",
+  description: "Open engineering roles at Easyio Technologies, a software company in Sopore, Kashmir.",
+  alternates: { canonical: "/careers" },
   keywords: "jobs srinagar, it jobs kashmir, software engineer srinagar, easyio careers, work in kashmir"
 };
 

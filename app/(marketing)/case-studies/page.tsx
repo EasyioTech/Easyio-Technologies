@@ -2,16 +2,14 @@ import { ArrowUpRight, Cpu, Zap, Globe, Shield, Box, MessageCircle } from "lucid
 import PageWrapper from "@/components/layout/PageWrapper";
 import { FadeIn } from "@/components/shared/Animations";
 import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHeading";
-import { db } from "@/lib/db";
-import { projects } from "@/lib/db/schema";
-import { desc } from "drizzle-orm";
+import { getProjects } from "@/lib/projects";
 import Link from "next/link";
-import { CACHE_TAGS, CACHE_DURATION, cacheQuery } from "@/lib/cache";
 import Image from "next/image";
 
 export const dynamic = 'force-dynamic';
 
 export const metadata = {
+  alternates: { canonical: "/case-studies" },
   title: "Case Studies & Portfolio | Easyio Technologies",
   description: "Concrete technical outcomes for ambitious organizations. Explore our production deployments in enterprise ERP software, cloud commerce, and EdTech systems.",
   keywords: "software case studies kashmir, it projects srinagar, easyio portfolio, enterprise automation results"
@@ -33,80 +31,8 @@ const categoryLabelMap: Record<string, string> = {
   CLOUD_ARCHITECTURE: "Global E-Commerce",
 };
 
-const getCachedProjects = cacheQuery(
-  async () => await db.select().from(projects).orderBy(desc(projects.createdAt)),
-  [CACHE_TAGS.PROJECTS],
-  CACHE_DURATION.MEDIUM
-);
-
 export default async function CaseStudiesPage() {
-  let deployments: any[] = [];
-  try {
-    deployments = await getCachedProjects();
-  } catch (e) {
-    console.error("Failed to fetch case studies:", e);
-  }
-
-  if (!deployments || deployments.length === 0) {
-    deployments = [
-      {
-        slug: "orupos-restaurant-pos-system",
-        title: "OruPos — Zero-Subscription Restaurant POS System",
-        description: "Zero-subscription restaurant POS platform engineered with real-time table management, QR contactless ordering, kitchen KOTs, automated GST billing, and daily sales analytics.",
-        category: "FINTECH_SECURITY",
-        image: "/projects/orupos.jpg",
-        link: "https://orupos.in"
-      },
-      {
-        slug: "oruerp-agency-enterprise-platform",
-        title: "Oru ERP — Multi-Branch Enterprise ERP Platform",
-        description: "High-throughput operational ERP engineered for apple cold storages, wholesale mandi traders, multi-branch distribution, and real-time ledger accounting across Kashmir & India.",
-        category: "DISTRIBUTED_SYSTEMS",
-        image: "/projects/oruerp.png",
-        link: "https://oruerp.com"
-      },
-      {
-        slug: "orulabs-realtime-training-platform",
-        title: "OruLabs — Live Training & Virtual Classroom Platform",
-        description: "Interactive real-time training platform for educators and institutions. Features sub-second WebRTC video, live engagement analytics, interactive whiteboards, and automated attendance.",
-        category: "AI_INFRASTRUCTURE",
-        image: "/projects/orulabs.png",
-        link: "https://orulabs.in"
-      },
-      {
-        slug: "get-oru-ecommerce-store-builder",
-        title: "Oru — Multi-Tenant E-Commerce Storefront Engine",
-        description: "Turnkey e-commerce platform empowering Kashmiri merchants, artisans, and retailers to launch high-conversion online stores with instant UPI/bank payouts, automated logistics, and zero coding.",
-        category: "CLOUD_ARCHITECTURE",
-        image: "/projects/get-oru.jpg",
-        link: "https://get-oru.com"
-      },
-      {
-        slug: "archly-cloud-microservices-infrastructure",
-        title: "Archly — Cloud Infrastructure & Microservices Engine",
-        description: "Resilient cloud hosting and orchestration platform built for high-concurrency microservices, automated container failovers, multi-region routing, and zero-downtime CI/CD deployments.",
-        category: "CLOUD_ARCHITECTURE",
-        image: "/projects/archly.png",
-        link: "https://archly.cloud"
-      },
-      {
-        slug: "check402-http-payment-gateway",
-        title: "Check402 — HTTP 402 Payment & API Paywall Middleware",
-        description: "High-security API monetization gateway enforcing cryptographic micropayments, HTTP 402 Payment Required protocols, dynamic token bucket rate-limiting, and fraud prevention.",
-        category: "FINTECH_SECURITY",
-        image: "/projects/check402.png",
-        link: "https://check402.com"
-      },
-      {
-        slug: "orutest-automated-qa-sandbox",
-        title: "OruTest — Distributed QA & Staging Sandbox",
-        description: "Isolated cloud testing sandbox and automated QA suite for end-to-end regression testing, WebSocket stress-testing, and real-time load benchmarking before production deployment.",
-        category: "INDUSTRIAL_LOGIC",
-        image: "/projects/orutest.png",
-        link: "https://orutest.site"
-      }
-    ];
-  }
+  const deployments = await getProjects();
 
   return (
     <PageWrapper>

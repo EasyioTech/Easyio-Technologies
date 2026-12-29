@@ -17,7 +17,7 @@ export default function EngineFeatures() {
           <div className="flex items-center gap-2.5 mb-2.5">
             <span className="text-[11px] font-bold tracking-[0.2em] text-zinc-400 uppercase">Core Systems</span>
           </div>
-          <PremiumHeading 
+          <PremiumHeading as="h2" 
             text="Built for Business Growth."
             highlightWords={["Business", "Growth."]}
             className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tighter text-zinc-950 leading-tight md:leading-none"
@@ -50,7 +50,7 @@ export default function EngineFeatures() {
               <div className="flex items-center gap-3 mb-4 md:mb-6">
                 <span className="text-[10px] font-black tracking-[0.2em] text-zinc-900/50 uppercase">01 / CORE SYSTEMS</span>
                 <div className="px-2 py-0.5 bg-zinc-950 text-[9px] font-mono font-bold text-white uppercase tracking-wider rounded-md shadow-sm">
-                  98.4% Efficiency
+                  Built to scale
                 </div>
               </div>
               <h3 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-zinc-950 tracking-tighter leading-[0.95] md:leading-[0.92] mb-3 md:mb-4">
@@ -225,7 +225,7 @@ export default function EngineFeatures() {
                     <span className="text-[10px] font-black text-white/90 uppercase tracking-wider">Cloud & DevOps</span>
                   </div>
                   <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-black/20 backdrop-blur-md rounded-md border border-white/10 text-[9px] font-mono font-bold text-white uppercase tracking-widest">
-                    99.99% Uptime
+                    99.9% Uptime
                   </div>
                 </div>
 

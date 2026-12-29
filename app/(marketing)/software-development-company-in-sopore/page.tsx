@@ -28,8 +28,8 @@ import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHe
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Best Tech Company in Sopore | Best Software Company in Sopore | Easyio",
-  description: "Easyio Technologies is recognized as the best tech company in Sopore and premier software company in North Kashmir. Headquartered at War Complex Tehsil Road, Sopore, we engineer custom ERPs, fruit mandi accounting, cold storage software, mobile apps, and web platforms.",
+  title: "Website Design & Software Company in Sopore | Easyio",
+  description: "Website design, mandi and cold storage software, billing and mobile apps from our Sopore office in War Complex, Tehsil Road.",
   alternates: {
     canonical: "https://easyio.tech/software-development-company-in-sopore",
   },
@@ -48,8 +48,8 @@ export const metadata: Metadata = {
     "cold storage software sopore"
   ],
   openGraph: {
-    title: "Best Tech & Software Development Company in Sopore | Easyio",
-    description: "Headquartered in Sopore, Kashmir. We build custom ERP systems, fruit mandi logistics, modern web apps, and enterprise software for local businesses and global enterprises.",
+    title: "Website Design & Software Company in Sopore | Easyio",
+    description: "Website design, mandi and cold storage software, billing and mobile apps from our Sopore office in War Complex, Tehsil Road.",
     url: "https://easyio.tech/software-development-company-in-sopore",
     siteName: "Easyio Technologies",
     images: [
@@ -163,7 +163,7 @@ const localServices = [
   },
   {
     title: "High-Performance Next.js Web Development",
-    desc: "Modern web applications built with Next.js 15 for sub-500ms load times, seamless mobile experiences, and dominant Google search engine rankings.",
+    desc: "Modern web applications built with Next.js 15 for fast load times, seamless mobile experiences, and dominant Google search engine rankings.",
     icon: Code2,
     tag: "Web & E-Commerce"
   },
@@ -191,17 +191,6 @@ const localServices = [
     icon: Sparkles,
     tag: "Artificial Intelligence"
   }
-];
-
-const soporeComparison = [
-  { feature: "Physical Office in Sopore", easyio: "War Complex, Tehsil Road (Local HQ)", competitors: "None (Remote or Srinagar only)" },
-  { feature: "Mandi Arath & Biyana Logic", easyio: "Native built-in domain calculations", competitors: "Generic retail only / unworkable" },
-  { feature: "Wooden & Box Crate Tracking", easyio: "Automated barcode & ledger sync", competitors: "Manual paper entries required" },
-  { feature: "Offline-First Synchronization", easyio: "Native PWA & Local IndexedDB", competitors: "Software freezes during outages" },
-  { feature: "Tech Stack Modernity", easyio: "Next.js 15, TypeScript, PostgreSQL", competitors: "Outdated PHP 5 / WordPress" },
-  { feature: "Page Speed Benchmark", easyio: "Sub-500ms (< 0.5s)", competitors: "Sluggish (> 4-7 seconds)" },
-  { feature: "Code & IP Ownership", easyio: "100% Client Code & IP Ownership", competitors: "Monthly recurring license fees" },
-  { feature: "On-Site Staff Training", easyio: "Hands-on at your premises in Sopore", competitors: "Remote phone calls / untraceable" },
 ];
 
 const faqs = [
@@ -360,46 +349,6 @@ export default function SoporeSoftwareCompanyPage() {
           </div>
         </section>
 
-        {/* Detailed Provider Comparison Table */}
-        <section className="py-24 bg-white border-y border-zinc-100">
-          <div className="max-w-[1440px] mx-auto px-6">
-            <div className="text-center max-w-3xl mx-auto mb-16">
-              <span className="text-xs font-black uppercase tracking-[0.25em] text-blue-600 mb-3 block">
-                Sopore Market Benchmark
-              </span>
-              <h2 className="text-3xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-6">
-                Why Sopore Businesses Choose Easyio Over Outdated Alternatives
-              </h2>
-              <p className="text-lg text-zinc-600 leading-relaxed">
-                See how our enterprise engineering standard compares against generic freelancers and distant agencies.
-              </p>
-            </div>
-
-            <div className="overflow-x-auto rounded-3xl border border-zinc-200 shadow-sm bg-white">
-              <table className="w-full text-left text-sm text-zinc-700 border-collapse">
-                <thead className="bg-zinc-50 border-b border-zinc-200 text-xs uppercase font-bold text-zinc-900">
-                  <tr>
-                    <th className="px-6 py-5">Operational Requirement</th>
-                    <th className="px-6 py-5 text-blue-600 font-black bg-blue-50/50">Easyio Technologies (Sopore HQ)</th>
-                    <th className="px-6 py-5">Generic Freelancers / Remote IT</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-zinc-100">
-                  {soporeComparison.map((row, idx) => (
-                    <tr key={idx} className="hover:bg-zinc-50/50 transition-colors">
-                      <td className="px-6 py-4 font-bold text-zinc-900">{row.feature}</td>
-                      <td className="px-6 py-4 font-semibold text-blue-700 bg-blue-50/30 flex items-center gap-2">
-                        <Check className="w-4 h-4 text-blue-600 shrink-0" />
-                        {row.easyio}
-                      </td>
-                      <td className="px-6 py-4 text-zinc-500">{row.competitors}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
 
         {/* Deep Dive: Apple Mandi & Cold Storage Operations */}
         <section className="py-24 bg-zinc-50">
@@ -413,7 +362,7 @@ export default function SoporeSoftwareCompanyPage() {
                   Software Purpose-Built for Sopore&apos;s Apple Trade &amp; Cold Stores
                 </h2>
                 <p className="text-lg text-zinc-600 mb-6 leading-relaxed">
-                  The fruit trade in Sopore processes billions of rupees in transactions every harvesting season. Standard accounting packages like Tally or Marg cannot handle the nuanced realities of commission agents (arathis), seasonal grower advances (biyana), crate recoveries, and cold-storage lot tracking.
+                  The fruit trade in Sopore processes billions of rupees in transactions every harvesting season. Standard accounting packages cannot handle the nuanced realities of commission agents (arathis), seasonal grower advances (biyana), crate recoveries, and cold-storage lot tracking.
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-start gap-3">
@@ -450,7 +399,7 @@ export default function SoporeSoftwareCompanyPage() {
         <section className="py-24 bg-white border-y border-zinc-100">
           <div className="max-w-[1000px] mx-auto px-6">
             <h2 className="text-3xl md:text-4xl font-black tracking-tighter text-zinc-900 mb-6 text-center">
-              Why Easyio is Ranked Among the Best Tech Companies in Kashmir
+              Why Businesses in Kashmir Choose Easyio
             </h2>
             <div className="prose prose-zinc max-w-none text-zinc-600 space-y-6 text-base leading-relaxed">
               <p>
