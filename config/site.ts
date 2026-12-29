@@ -1,3 +1,6 @@
+// The one public address. Hard-coded so a wrong environment value cannot change canonicals.
+export const SITE_URL = "https://easyio.tech";
+
 export const siteConfig = {
   name: "Easyio Technologies",
   shortName: "Easyio",
@@ -44,16 +47,12 @@ export const footerLinks = {
       { label: "About", href: "/about" },
       { label: "Blog", href: "/blog" },
       { label: "Careers", href: "/careers" },
-      { label: "Press", href: "/press" },
       { label: "Contact", href: "/contact" },
     ],
   },
   resources: {
     title: "Resources",
     links: [
-      { label: "Documentation", href: "/docs" },
-      { label: "Guides", href: "/guides" },
-      { label: "Community", href: "/community" },
       { label: "Contact Support", href: "/contact" },
     ],
   },
@@ -75,7 +74,6 @@ export const footerLinks = {
     links: [
       { label: "Privacy Policy", href: "/privacy" },
       { label: "Terms of Service", href: "/terms" },
-      { label: "Cookie Policy", href: "/cookies" },
     ],
   },
 };
@@ -101,11 +99,4 @@ export const services = [
     description: "Secure, automated, cloud-native deployment pipelines.",
     icon: "Server",
   },
-];
-
-export const stats = [
-  { label: "Projects Delivered", value: "50+" },
-  { label: "Team Members", value: "25+" },
-  { label: "Years of Expertise", value: "10+" },
-  { label: "Companies Served", value: "40+" },
 ];

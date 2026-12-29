@@ -21,8 +21,8 @@ import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHe
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cloud Infrastructure & DevOps | High-Availability Architecture | Easyio",
-  description: "Resilient, auto-scaling cloud deployments with multi-region backups, zero downtime, and edge orchestration. Engineered by Easyio Technologies.",
+  title: "Cloud Hosting & DevOps Services | Easyio Technologies",
+  description: "Cloud setup, deployment pipelines, backups and monitoring to keep your applications available.",
   alternates: {
     canonical: "https://easyio.tech/cloud-infrastructure",
   },
@@ -36,8 +36,8 @@ export const metadata: Metadata = {
     "easyio cloud infrastructure"
   ],
   openGraph: {
-    title: "Cloud Infrastructure & DevOps | Easyio Technologies",
-    description: "Resilient, auto-scaling cloud deployments with multi-region backup and zero downtime. Engineered for enterprise uptime and extreme cost-efficiency.",
+    title: "Cloud Hosting & DevOps Services | Easyio Technologies",
+    description: "Cloud setup, deployment pipelines, backups and monitoring to keep your applications available.",
     url: "https://easyio.tech/cloud-infrastructure",
     siteName: "Easyio Technologies",
     images: [
@@ -61,7 +61,7 @@ const jsonLd = {
   "provider": {
     "@id": "https://easyio.tech/#organization"
   },
-  "description": "Architecting resilient, multi-region cloud infrastructure, containerized deployments, automated disaster recovery, and 99.99% uptime systems.",
+  "description": "Architecting resilient, multi-region cloud infrastructure, containerized deployments, automated disaster recovery, and 99.9% uptime systems.",
   "areaServed": "Global"
 };
 
@@ -70,7 +70,7 @@ const infrastructurePillars = [
     title: "Multi-Region Automated Failover",
     desc: "Single-data-center deployments are fragile. We configure active-passive and active-active geographic routing so if an AWS, Google Cloud, or DigitalOcean region suffers an outage, traffic reroutes in seconds with zero data loss.",
     icon: Network,
-    badge: "99.99% Uptime"
+    badge: "99.9% Uptime"
   },
   {
     title: "Predictive Auto-Scaling",
@@ -95,7 +95,7 @@ const infrastructurePillars = [
 const cloudServices = [
   {
     title: "Private VPS & Hybrid Cloud Deployment",
-    desc: "Save up to 65% compared to bloated public cloud bills. We architect high-performance bare-metal and private VPS clusters tailored for local and national enterprises."
+    desc: "Keep hosting costs predictable compared with oversized public cloud bills. We architect high-performance bare-metal and private VPS clusters tailored for local and national enterprises."
   },
   {
     title: "Containerization & CI/CD Pipelines",
@@ -180,7 +180,7 @@ export default function CloudInfrastructurePage() {
               {/* Metrics */}
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mt-16 pt-12 border-t border-zinc-200 text-left">
                 <div>
-                  <div className="text-2xl font-black text-zinc-950">99.99%</div>
+                  <div className="text-2xl font-black text-zinc-950">99.9%</div>
                   <div className="text-xs text-zinc-500 font-medium">Uptime SLA guarantee</div>
                 </div>
                 <div>
@@ -192,8 +192,8 @@ export default function CloudInfrastructurePage() {
                   <div className="text-xs text-zinc-500 font-medium">Downtime deployments</div>
                 </div>
                 <div>
-                  <div className="text-2xl font-black text-zinc-950">65%</div>
-                  <div className="text-xs text-zinc-500 font-medium">Average cloud cost savings</div>
+                  <div className="text-2xl font-black text-zinc-950">Lower</div>
+                  <div className="text-xs text-zinc-500 font-medium">Typical hosting bills</div>
                 </div>
               </div>
             </div>
@@ -251,7 +251,7 @@ export default function CloudInfrastructurePage() {
                 Infrastructure Architecture
               </span>
               <h2 className="text-3xl md:text-5xl font-black tracking-tighter mb-6">
-                Engineered for 99.99% Availability
+                Engineered for 99.9% Availability
               </h2>
               <p className="text-zinc-400 text-lg leading-relaxed">
                 We combine industry-standard containerization, geographic redundancy, and proactive monitoring to ensure uninterrupted service.

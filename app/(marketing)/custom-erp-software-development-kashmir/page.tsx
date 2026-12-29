@@ -21,13 +21,13 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Custom ERP Software Development in Kashmir | Easyio",
-  description: "Scale your Kashmir-based business with a custom ERP system. We build tailored inventory, HR, and operations software that perfectly fits your workflow.",
+  description: "ERP software built around your business: inventory, accounts, HR and operations for companies in Kashmir.",
   alternates: {
     canonical: "https://easyio.tech/custom-erp-software-development-kashmir",
   },
   openGraph: {
-    title: "Custom ERP Software Development in Kashmir",
-    description: "Tailored business management software for enterprises in Jammu & Kashmir.",
+    title: "Custom ERP Software Development in Kashmir | Easyio",
+    description: "ERP software built around your business: inventory, accounts, HR and operations for companies in Kashmir.",
     url: "https://easyio.tech/custom-erp-software-development-kashmir",
     siteName: "Easyio Technologies",
     type: "website",
@@ -49,7 +49,7 @@ const jsonLd = {
 };
 
 const benefits = [
-  { title: "No Monthly Licensing Fees", desc: "Stop paying per-user subscriptions for software like Zoho or SAP. You own the custom code, saving you thousands of dollars annually as your team grows.", icon: Zap },
+  { title: "No Monthly Licensing Fees", desc: "Stop paying per-user subscriptions for software. You own the custom code, saving you thousands of dollars annually as your team grows.", icon: Zap },
   { title: "Exact Workflow Match", desc: "Off-the-shelf software forces you to adapt your business to their software. We build systems that adapt exactly to how your team already works, minimizing training time.", icon: Settings },
   { title: "Bank-Grade Security", desc: "Your customer and financial data is encrypted and completely under your control, hosted securely on private cloud infrastructure.", icon: ShieldCheck },
   { title: "Local Support & Training", desc: "When you need training, system modifications, or immediate technical help, our team in Kashmir is just a phone call away.", icon: Users },
@@ -66,7 +66,7 @@ const erpModules = [
 
 const faqs = [
   { q: "What is an ERP system and why do I need one?", a: "ERP (Enterprise Resource Planning) is software that integrates all your business processes—inventory, HR, finance, sales—into a single, unified system. You need it if you are relying on multiple disconnected spreadsheets, facing data silos, or struggling to scale operations smoothly." },
-  { q: "Custom ERP vs. Off-the-shelf ERP (like SAP or Zoho): Which is better?", a: "Off-the-shelf ERPs are built for the 'average' business. They often have bloated features you don't need and lack specific features you do need. They also charge per-user monthly fees. A custom ERP is built exactly for your workflow, you own the IP, and there are no recurring per-user licenses." },
+  { q: "Custom ERP vs. Off-the-shelf ERP: Which is better?", a: "Off-the-shelf ERPs are built for the 'average' business. They often have bloated features you don't need and lack specific features you do need. They also charge per-user monthly fees. A custom ERP is built exactly for your workflow, you own the IP, and there are no recurring per-user licenses." },
   { q: "How much does a custom ERP cost to develop in Kashmir?", a: "The cost depends entirely on the modules required (e.g., just inventory vs. full suite). While the upfront development cost is higher than a first-month subscription of a SaaS product, a custom ERP typically pays for itself within 1-2 years through saved licensing fees and increased operational efficiency." },
   { q: "Will you provide training to our staff?", a: "Yes. As a local firm based in Kashmir, we provide hands-on training sessions for your staff, ensuring a smooth transition. We also design our systems with modern, intuitive user interfaces that require very little technical expertise to operate." },
   { q: "Can the ERP be accessed on mobile devices?", a: "Absolutely. We develop responsive web applications that work perfectly on desktops, tablets, and smartphones, allowing your field staff or warehouse managers to input data on the go." }
@@ -125,7 +125,7 @@ export default function CustomERPPage() {
 
             <h3 className="text-2xl md:text-3xl font-black tracking-tighter text-zinc-900 mt-12 mb-6">The Hidden Costs of Off-The-Shelf ERPs</h3>
             <p className="text-zinc-600 leading-relaxed mb-6">
-              Many local businesses initially try to adopt popular off-the-shelf software like SAP, Zoho, or Oracle. While these are powerful tools, they are designed for the "average" global corporation. They come with two massive drawbacks for regional enterprises:
+              Many local businesses initially try to adopt popular off-the-shelf software. While these can be powerful tools, they are designed for the "average" global corporation. They come with two massive drawbacks for regional enterprises:
             </p>
             <ul className="list-disc pl-6 text-zinc-600 space-y-3 mb-8">
               <li><strong>The Subscription Trap:</strong> Off-the-shelf software charges you per user, per month. As you hire more staff—warehouse workers, sales reps, accountants—your software bill increases exponentially. A custom ERP requires a higher upfront investment, but there are zero per-user licensing fees. You own the software IP entirely. Over a 2-3 year period, a custom ERP almost always results in a significantly lower Total Cost of Ownership (TCO).</li>

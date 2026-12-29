@@ -22,13 +22,13 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "SaaS Application Development in Kashmir | Easyio",
-  description: "Turn your startup idea into a scalable SaaS product. Easyio provides expert SaaS application development and cloud architecture in Srinagar, Kashmir.",
+  description: "SaaS product development for startups and businesses in Kashmir, from first version to a secure, scalable platform.",
   alternates: {
     canonical: "https://easyio.tech/saas-application-development-kashmir",
   },
   openGraph: {
-    title: "SaaS Application Development in Kashmir",
-    description: "Launch your next SaaS product with Kashmir's top engineering team. We build scalable, secure, and modern SaaS applications.",
+    title: "SaaS Application Development in Kashmir | Easyio",
+    description: "SaaS product development for startups and businesses in Kashmir, from first version to a secure, scalable platform.",
     url: "https://easyio.tech/saas-application-development-kashmir",
     siteName: "Easyio Technologies",
     type: "website",

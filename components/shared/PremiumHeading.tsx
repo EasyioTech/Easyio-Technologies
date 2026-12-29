@@ -1,6 +1,6 @@
 'use client';
 
-import { m, Variants } from 'framer-motion';
+import { m } from 'framer-motion';
 import React from 'react';
 
 interface PremiumHeadingProps {
@@ -22,73 +22,23 @@ export const PremiumHeading: React.FC<PremiumHeadingProps> = ({
 }) => {
   const words = text.split(' ');
 
-  const container: Variants = {
-    hidden: { opacity: 0 },
-    visible: (i = 1) => ({
-      opacity: 1,
-      transition: { 
-        staggerChildren: 0.12, 
-        delayChildren: delay + (i * 0.1),
-        ease: [0.2, 0.65, 0.3, 0.9] as const
-      },
-    }),
-  };
-
-  const child: Variants = {
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.5,
-        ease: [0.16, 1, 0.3, 1]
-      },
-    },
-    hidden: {
-      opacity: 0,
-      y: 16,
-      transition: {
-        duration: 0.4
-      },
-    },
-  };
-
+  // The text is rendered once, with real spaces, so crawlers read it as written.
   return (
     <Tag className={className}>
-      {/* Mobile rendering path: Direct rendered text to eliminate 20+ Framer Motion spring listeners on phone screens */}
-      <span className="block md:hidden">
-        {words.map((word, index) => {
-          const isHighlighted = highlightWords.some(h => word.toLowerCase().includes(h.toLowerCase()));
-          return (
-            <span key={index} className={`inline-block mr-[0.22em] last:mr-0 ${isHighlighted ? highlightClassName : ''}`}>
+      {words.map((word, index) => {
+        const isHighlighted = highlightWords.some(h => word.toLowerCase().includes(h.toLowerCase()));
+        return (
+          <React.Fragment key={index}>
+            {index > 0 && ' '}
+            <span
+              className={`inline-block md:animate-heading-word ${isHighlighted ? highlightClassName : ''}`}
+              style={{ animationDelay: `${delay + 0.1 + index * 0.12}s` }}
+            >
               {word}
             </span>
-          );
-        })}
-      </span>
-
-      {/* Desktop rendering path: High-fidelity stagger animation */}
-      <m.div
-        variants={container}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-100px" }}
-        className="hidden md:inline-block"
-      >
-        {words.map((word, index) => {
-          const isHighlighted = highlightWords.some(h => word.toLowerCase().includes(h.toLowerCase()));
-          
-          return (
-            <span key={index} className="inline-block overflow-visible py-2 -my-2 mr-[0.25em] last:mr-0">
-              <m.span
-                variants={child}
-                className={`inline-block ${isHighlighted ? highlightClassName : ''}`}
-              >
-                {word}
-              </m.span>
-            </span>
-          );
-        })}
-      </m.div>
+          </React.Fragment>
+        );
+      })}
     </Tag>
   );
 };

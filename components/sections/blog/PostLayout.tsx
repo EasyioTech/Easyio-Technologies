@@ -122,7 +122,7 @@ function formatEmojiContent(children: any): any {
 // Custom MDX Components - Tailored, editorial, completely un-AI
 export const customComponents = {
   h1: (props: any) => (
-    <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-zinc-950 mt-16 mb-8 leading-[1.15]" {...props} />
+    <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-zinc-950 mt-16 mb-8 leading-[1.15]" {...props} />
   ),
   h2: (props: any) => {
     const id = generateSlug(props.children);

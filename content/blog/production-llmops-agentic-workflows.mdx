@@ -88,18 +88,6 @@ Deploying Easyio's agentic workflows across regional commercial operations and f
 
 ---
 
-## Comparison: Wrapper Chatbot vs. Easyio Production LLMOps
-
-| Feature | Naive Chatbot Wrapper | Easyio Production LLMOps |
-| :--- | :--- | :--- |
-| **Data Grounding** | Generic public web data | Hybrid Dense/Sparse RAG with Cross-Encoder Reranking |
-| **Tool Execution** | Text answers only (passive) | Active tool use: SQL, REST APIs, Webhooks |
-| **Output Reliability** | Unpredictable natural language | Strictly validated, typed JSON schemas (Zod/Pydantic) |
-| **Data Privacy** | Shared multi-tenant third-party logs | Zero-data-retention APIs or sovereign on-prem models |
-| **Cost Optimization** | Fixed heavy model on all prompts | Dynamic model routing & prefix prompt caching |
-
----
-
 ## Frequently Asked Questions
 
 ### Can Easyio deploy AI models on our private, on-premise infrastructure?

@@ -6,6 +6,7 @@ import { projects } from '@/lib/db/schema';
 import { eq } from 'drizzle-orm';
 import { z } from 'zod';
 import { CACHE_TAGS } from '@/lib/cache';
+import { requireAdmin } from '@/lib/auth';
 
 const projectSchema = z.object({
   title: z.string().min(2, 'Title is too short'),
@@ -23,6 +24,7 @@ const projectSchema = z.object({
 });
 
 export async function getProject(id: string) {
+  await requireAdmin();
   try {
     const [item] = await db.select().from(projects).where(eq(projects.id, id)).limit(1);
     return item || null;
@@ -32,6 +34,7 @@ export async function getProject(id: string) {
 }
 
 export async function createProject(data: z.infer<typeof projectSchema>) {
+  await requireAdmin();
   try {
     const validatedData = projectSchema.parse(data);
 
@@ -52,6 +55,7 @@ export async function createProject(data: z.infer<typeof projectSchema>) {
 }
 
 export async function updateProject(id: string, data: Partial<z.infer<typeof projectSchema>>) {
+  await requireAdmin();
   try {
     await db.update(projects)
       .set({ ...data, updatedAt: new Date() })
@@ -70,6 +74,7 @@ export async function updateProject(id: string, data: Partial<z.infer<typeof pro
 }
 
 export async function deleteProject(id: string) {
+  await requireAdmin();
   try {
     await db.delete(projects).where(eq(projects.id, id));
 

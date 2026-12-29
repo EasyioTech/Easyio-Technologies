@@ -20,8 +20,8 @@ import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHe
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Enterprise Security & Data Protection | Bank-Grade Standards | Easyio",
-  description: "Bank-grade cryptographic encryption, granular role-based access control, and zero-trust security architectures engineered in Sopore by Easyio Technologies.",
+  title: "Application Security & Data Protection | Easyio",
+  description: "Encryption, role-based access and audit logs to protect your business software and customer data.",
   alternates: {
     canonical: "https://easyio.tech/enterprise-security",
   },
@@ -35,8 +35,8 @@ export const metadata: Metadata = {
     "easyio enterprise security"
   ],
   openGraph: {
-    title: "Enterprise Security & Data Protection | Easyio Technologies",
-    description: "Bank-grade encryption & global standards, engineered in Sopore. Absolute data sovereignty with zero vendor lock-in.",
+    title: "Application Security & Data Protection | Easyio",
+    description: "Encryption, role-based access and audit logs to protect your business software and customer data.",
     url: "https://easyio.tech/enterprise-security",
     siteName: "Easyio Technologies",
     images: [
@@ -116,7 +116,7 @@ const faqs = [
     a: "We implement granular Role-Based Access Control (RBAC). A billing cashier only sees the POS screen; a warehouse manager only views inventory manifests; while master financial margins, profit reports, and bank balances are strictly restricted to authenticated executive accounts requiring two-factor authentication."
   },
   {
-    q: "Are custom software systems more secure than public SaaS tools like Zoho or QuickBooks?",
+    q: "Are custom software systems more secure than public SaaS tools?",
     a: "Yes. Public SaaS tools store your company's data in massive shared multi-tenant databases alongside tens of thousands of other companies, making them primary targets for global credential attacks. A custom system built by Easyio is hosted in your own private, isolated environment where only your organization has access."
   },
   {

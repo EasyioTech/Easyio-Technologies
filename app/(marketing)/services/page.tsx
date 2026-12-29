@@ -5,8 +5,9 @@ import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHe
 import Link from "next/link";
 
 export const metadata = {
-  title: "Technical Services & System Architecture | Easyio Technologies",
-  description: "High-reliability software engineering and enterprise system architecture. From custom ERPs and SaaS platforms to cloud infrastructure, built in Kashmir for global scale.",
+  alternates: { canonical: "/services" },
+  title: "Software, Web & App Development Services | Easyio",
+  description: "Our services: custom software, ERP, websites, mobile apps, cloud hosting and support, delivered from Kashmir.",
   keywords: "technical services srinagar, software architecture kashmir, erp systems srinagar, it consulting jammu kashmir"
 };
 
@@ -34,7 +35,7 @@ const serviceStreams = [
   },
   {
     title: "Cloud Infrastructure",
-    desc: "Resilient, auto-scaling cloud deployments with automated CI/CD pipelines, multi-region backups, and 99.99% uptime availability.",
+    desc: "Resilient, auto-scaling cloud deployments with automated CI/CD pipelines, multi-region backups, and 99.9% uptime availability.",
     icon: Globe,
     tag: "Cloud & DevOps",
     href: "/cloud-infrastructure"

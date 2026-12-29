@@ -26,8 +26,8 @@ import { PremiumHeading, PremiumSubheading } from "@/components/shared/PremiumHe
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Web Development Company in Srinagar | Fast, SEO-Optimized Sites | Easyio",
-  description: "Easyio Technologies is a top web development company in Srinagar. We build sub-second, SEO-optimized, and mobile-friendly business websites and e-commerce stores using Next.js.",
+  title: "Web Developer in Srinagar | Website Development | Easyio",
+  description: "Hire a web developer in Srinagar for fast, mobile-friendly business websites and online stores with SEO built in.",
   alternates: {
     canonical: "https://easyio.tech/web-development-company-in-srinagar",
   },
@@ -43,8 +43,8 @@ export const metadata: Metadata = {
     "software company in srinagar"
   ],
   openGraph: {
-    title: "Web Development Company in Srinagar | Easyio Technologies",
-    description: "Build incredibly fast, SEO-optimized, and mobile-friendly business websites in Srinagar, Kashmir with sub-second page loads.",
+    title: "Web Developer in Srinagar | Website Development | Easyio",
+    description: "Hire a web developer in Srinagar for fast, mobile-friendly business websites and online stores with SEO built in.",
     url: "https://easyio.tech/web-development-company-in-srinagar",
     siteName: "Easyio Technologies",
     images: [
@@ -77,7 +77,7 @@ const jsonLd = {
         { "@type": "City", "name": "Baramulla" },
         { "@type": "State", "name": "Jammu and Kashmir" }
       ],
-      "description": "High-performance web development, e-commerce stores, and corporate websites built with Next.js in Srinagar with sub-500ms load speeds and technical SEO."
+      "description": "High-performance web development, e-commerce stores, and corporate websites built with Next.js in Srinagar with fast load speeds and technical SEO."
     },
     {
       "@type": "FAQPage",
@@ -88,7 +88,7 @@ const jsonLd = {
           "name": "Which is the best web development company in Srinagar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Easyio Technologies is recognized as the leading web development company in Srinagar and Kashmir. Utilizing modern Next.js 15 and React 19 architecture, Easyio engineers sub-500ms websites that rank #1 on Google and deliver superior conversion rates for local businesses and global exporters."
+            "text": "Easyio Technologies is a web development company serving Srinagar and Kashmir. Utilizing modern Next.js 15 and React 19 architecture, Easyio engineers fast websites built to rank well on Google and deliver superior conversion rates for local businesses and global exporters."
           }
         },
         {
@@ -130,7 +130,7 @@ const jsonLd = {
 
 const webFeatures = [
   { 
-    name: "Sub-500ms Loading Speed", 
+    name: "Fast Loading Speed", 
     desc: "Engineered on Next.js 15 Server Components and Edge Caching for instant page rendering that keeps mobile visitors engaged.", 
     icon: Zap 
   },
@@ -191,7 +191,7 @@ const pricingTiers = [
     desc: "Ideal for local service companies, consultancies, and retailers seeking high-authority online presence.",
     features: [
       "Custom Next.js 15 & React 19 architecture",
-      "Sub-500ms load times on mobile 4G",
+      "Fast load times on mobile 4G",
       "Up to 5 custom-designed pages",
       "Technical SEO & Google Business integration",
       "WhatsApp direct click-to-chat integration",
@@ -324,7 +324,7 @@ export default function WebCompanySrinagarPage() {
                 <div className="flex items-center gap-3">
                   <Search className="w-6 h-6 text-orange-600 shrink-0" />
                   <div>
-                    <div className="text-xl font-black text-zinc-900">Rank #1 SEO</div>
+                    <div className="text-xl font-black text-zinc-900">SEO Ready</div>
                     <div className="text-xs text-zinc-500 font-medium">Structured schema built-in</div>
                   </div>
                 </div>

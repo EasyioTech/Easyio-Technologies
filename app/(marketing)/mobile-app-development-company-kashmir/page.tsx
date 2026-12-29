@@ -20,13 +20,13 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Mobile App Development Company in Kashmir | Easyio",
-  description: "Build iOS and Android applications with Easyio Technologies. We are the top mobile app development agency based in Srinagar and Sopore, building cross-platform apps.",
+  description: "Android and iOS app development in Srinagar and Sopore, from first idea to the app stores.",
   alternates: {
     canonical: "https://easyio.tech/mobile-app-development-company-kashmir",
   },
   openGraph: {
-    title: "Mobile App Development Company in Kashmir",
-    description: "Expert iOS and Android app development services. From concept to App Store.",
+    title: "Mobile App Development Company in Kashmir | Easyio",
+    description: "Android and iOS app development in Srinagar and Sopore, from first idea to the app stores.",
     url: "https://easyio.tech/mobile-app-development-company-kashmir",
     siteName: "Easyio Technologies",
     type: "website",

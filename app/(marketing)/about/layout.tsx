@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { generateMetadata as generateSEOMetadata, generateJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = generateSEOMetadata({
-  title: "About Easyio Technologies | Leadership, Engineering Lab & Mission",
+  title: "About Easyio Technologies | Software Company in Sopore",
   description:
-    "Discover Easyio Technologies — Kashmir's premier software engineering firm and technology consultancy founded in Sopore by Mohammad Faheem, Burhan Ali, and Mohammad Ayoob. Specializing in enterprise ERPs, cloud platforms, and custom software.",
+    "Easyio Technologies is a software company founded in Sopore by Mohammad Faheem, Burhan Ali and Mohammad Ayoob.",
   canonicalUrl: "https://easyio.tech/about",
   keywords: [
     "Easyio Technologies",

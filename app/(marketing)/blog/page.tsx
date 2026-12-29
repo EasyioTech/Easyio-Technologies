@@ -9,16 +9,16 @@ import { getBlogPosts } from "@/lib/blog";
 
 export const dynamic = 'force-dynamic';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://easyio.tech';
+import { SITE_URL as siteUrl } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: "Software & Tech Guides Kashmir | Custom ERPs & Architecture | Easyio",
-  description: "Explore in-depth software engineering guides, apple mandi ERPs, cold storage logistics, and technology benchmarks in Kashmir by Easyio Technologies.",
+  title: "Software & Web Development Guides for Kashmir | Easyio",
+  description: "Guides on websites, apps, ERP and billing software for businesses in Kashmir, from the Easyio Technologies team.",
   keywords: ["software company in kashmir", "tech company in kashmir", "ERP systems kashmir", "software architecture", "apple mandi software", "engineering blog"],
   openGraph: {
     type: 'website',
-    title: "Software & Tech Guides Kashmir | Easyio Technologies",
-    description: "In-depth engineering guides, custom ERPs, cold storage software, and tech benchmarks in Kashmir.",
+    title: "Software & Web Development Guides for Kashmir | Easyio",
+    description: "Guides on websites, apps, ERP and billing software for businesses in Kashmir, from the Easyio Technologies team.",
     images: [{ url: `${siteUrl}/og-image.png`, width: 1200, height: 630 }],
     url: `${siteUrl}/blog`,
   },

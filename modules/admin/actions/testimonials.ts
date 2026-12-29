@@ -6,6 +6,7 @@ import { testimonials } from '@/lib/db/schema';
 import { eq } from 'drizzle-orm';
 import { z } from 'zod';
 import { CACHE_TAGS } from '@/lib/cache';
+import { requireAdmin } from '@/lib/auth';
 
 const testimonialSchema = z.object({
   name: z.string().min(2, 'Name is required'),
@@ -17,6 +18,7 @@ const testimonialSchema = z.object({
 });
 
 export async function getTestimonial(id: string) {
+  await requireAdmin();
   try {
     const [item] = await db.select().from(testimonials).where(eq(testimonials.id, id)).limit(1);
     return item || null;
@@ -26,6 +28,7 @@ export async function getTestimonial(id: string) {
 }
 
 export async function createTestimonial(data: z.infer<typeof testimonialSchema>) {
+  await requireAdmin();
   try {
     const validatedData = testimonialSchema.parse(data);
 
@@ -45,6 +48,7 @@ export async function createTestimonial(data: z.infer<typeof testimonialSchema>)
 }
 
 export async function updateTestimonial(id: string, data: Partial<z.infer<typeof testimonialSchema>>) {
+  await requireAdmin();
   try {
     await db.update(testimonials)
       .set(data)
@@ -60,6 +64,7 @@ export async function updateTestimonial(id: string, data: Partial<z.infer<typeof
 }
 
 export async function deleteTestimonial(id: string) {
+  await requireAdmin();
   try {
     await db.delete(testimonials).where(eq(testimonials.id, id));
 

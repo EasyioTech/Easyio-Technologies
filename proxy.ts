@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
+import { isValidSession, SESSION_COOKIE } from '@/lib/auth';
 
 export function proxy(request: NextRequest) {
   const host = request.headers.get('host') || '';
@@ -8,6 +9,15 @@ export function proxy(request: NextRequest) {
     const newHost = host.replace(/^www\./, '');
     const url = new URL(request.nextUrl.pathname + request.nextUrl.search, `https://${newHost}`);
     return NextResponse.redirect(url, 301);
+  }
+
+  const { pathname } = request.nextUrl;
+  if (pathname === '/dashboard' || pathname.startsWith('/dashboard/')) {
+    const admin = isValidSession(request.cookies.get(SESSION_COOKIE)?.value);
+    const gated = admin ? NextResponse.next() : NextResponse.redirect(new URL('/login', request.url));
+    gated.headers.set('X-Robots-Tag', 'noindex, nofollow');
+    gated.headers.set('Cache-Control', 'private, no-store');
+    return gated;
   }
 
   const response = NextResponse.next();
@@ -34,7 +44,8 @@ export function proxy(request: NextRequest) {
 
   // API routes - shorter cache
   if (request.nextUrl.pathname.startsWith('/api')) {
-    response.headers.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+    response.headers.set('Cache-Control', 'private, no-store');
+    response.headers.set('X-Robots-Tag', 'noindex');
   }
 
   // Static assets via public folder
@@ -42,7 +53,7 @@ export function proxy(request: NextRequest) {
     request.nextUrl.pathname.startsWith('/public') ||
     /\.(js|css|woff|woff2|ttf|eot|svg|png|jpg|jpeg|gif|webp)$/.test(request.nextUrl.pathname)
   ) {
-    response.headers.set('Cache-Control', 'public, max-age=31536000, immutable');
+    response.headers.set('Cache-Control', 'public, max-age=604800, stale-while-revalidate=86400');
   }
 
   return response;

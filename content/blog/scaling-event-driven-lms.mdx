@@ -90,18 +90,6 @@ Under automated distributed load testing simulating 1,200,000 concurrent user se
 
 ---
 
-## Comparison: Traditional LMS vs. Easyio Event-Driven Architecture
-
-| Factor | Legacy Monolithic LMS (Moodle / Canvas) | Easyio Event-Driven LMS Architecture |
-| :--- | :--- | :--- |
-| **Peak Concurrency Limit** | 5,000 to 15,000 users before crashing | 1,000,000+ users with horizontal auto-scaling |
-| **Exam Submission Speed** | 2 to 8 seconds (often times out) | &lt; 10 milliseconds instant queue acknowledgment |
-| **Real-Time Leaderboard** | Heavy SQL queries (crashes database) | Redis In-Memory Sorted Sets (&lt; 2ms query) |
-| **Video Streaming** | Buffers and freezes on weak signals | Adaptive HLS edge streaming with low-bandwidth mode |
-| **Infrastructure Scalability**| Expensive manual server resizing | Dynamic Kubernetes pod autoscaling in seconds |
-
----
-
 ## Frequently Asked Questions
 
 ### Can this architecture integrate with our existing question bank and student databases?

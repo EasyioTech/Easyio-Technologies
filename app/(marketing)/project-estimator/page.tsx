@@ -6,9 +6,9 @@ import { ShieldCheck, Clock, Zap, CheckCircle2, ArrowUpRight, HelpCircle, FileTe
 import Link from "next/link";
 
 export const metadata = generateMetadata({
-  title: "Interactive Software Cost & Timeline Estimator | Easyio Technologies",
+  title: "Website & Software Cost Estimator | Easyio",
   description:
-    "Calculate instant development costs and timelines for custom ERPs, SaaS web apps, mobile applications, and AI systems. Transparent pricing for clients in Kashmir, India, and the USA.",
+    "Estimate the cost and timeline of a website, mobile app, SaaS or ERP project in a minute.",
   canonicalUrl: "https://easyio.tech/project-estimator",
   keywords: [
     "software development cost calculator",
@@ -44,7 +44,7 @@ const ESTIMATOR_SCHEMA = {
 const FAQS = [
   {
     q: "How accurate is this online estimator?",
-    a: "This calculator provides a high-confidence ballpark based on over 50+ enterprise systems, custom ERPs, and web platforms we have built. Following your submission, a senior systems architect reviews your exact requirements and delivers a binding, fixed-price milestone quote within 24 hours.",
+    a: "This calculator provides a high-confidence ballpark based on the enterprise systems, custom ERPs, and web platforms we have built. Following your submission, a senior systems architect reviews your exact requirements and delivers a binding, fixed-price milestone quote within 24 hours.",
   },
   {
     q: "Do I own 100% of the code and intellectual property?",

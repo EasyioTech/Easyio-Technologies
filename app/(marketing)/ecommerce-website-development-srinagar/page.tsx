@@ -22,13 +22,13 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "E-Commerce Website Development in Srinagar | Easyio",
-  description: "Launch your online store with Kashmir's premier e-commerce developers. We build high-conversion Shopify and custom Next.js storefronts that drive global sales.",
+  description: "Online store design and development in Srinagar with UPI and card payments, for handicraft, dry fruit and retail businesses.",
   alternates: {
     canonical: "https://easyio.tech/ecommerce-website-development-srinagar",
   },
   openGraph: {
-    title: "E-Commerce Website Development in Srinagar",
-    description: "Launch a high-conversion online store and sell globally from Kashmir.",
+    title: "E-Commerce Website Development in Srinagar | Easyio",
+    description: "Online store design and development in Srinagar with UPI and card payments, for handicraft, dry fruit and retail businesses.",
     url: "https://easyio.tech/ecommerce-website-development-srinagar",
     siteName: "Easyio Technologies",
     type: "website",

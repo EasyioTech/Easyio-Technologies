@@ -15,7 +15,7 @@ export default function LocalAdvantage() {
             <div className="mb-4 md:mb-6">
               <span className="text-xs font-bold tracking-[0.2em] text-zinc-400 uppercase">Regional Engineering Authority</span>
             </div>
-            <PremiumHeading 
+            <PremiumHeading as="h2" 
               text="The Best Tech Company in Kashmir."
               highlightWords={["Best", "Tech", "Kashmir."]}
               className="text-3xl sm:text-5xl lg:text-7xl font-black tracking-tighter text-zinc-950 leading-[1.1]"

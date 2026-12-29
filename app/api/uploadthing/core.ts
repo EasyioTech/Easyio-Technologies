@@ -1,4 +1,6 @@
 import { createUploadthing, type FileRouter } from "uploadthing/next";
+import { UploadThingError } from "uploadthing/server";
+import { isAdmin } from "@/lib/auth";
 
 const f = createUploadthing();
 
@@ -8,8 +10,7 @@ export const ourFileRouter = {
   imageUploader: f({ image: { maxFileSize: "4MB", maxFileCount: 1 } })
     // Set permissions and file types for this FileRoute
     .middleware(async () => {
-      // This code runs on your server before upload
-      // You can add auth here (e.g. Clerk)
+      if (!(await isAdmin())) throw new UploadThingError("Not authorised");
       return { userId: "admin" };
     })
     .onUploadComplete(async ({ metadata, file }) => {

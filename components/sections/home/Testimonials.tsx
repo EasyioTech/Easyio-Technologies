@@ -29,18 +29,6 @@ const testimonials = [
     role: "Co-Founder, TechValley Logistics",
   },
   {
-    text: "Our educational institute needed a custom LMS. Easyio built a platform that handles thousands of students without a hitch.",
-    image: "https://api.dicebear.com/7.x/avataaars/svg?seed=Dr Fayaz",
-    name: "Dr. Fayaz",
-    role: "Director, Apex Academy",
-  },
-  {
-    text: "The migration to a cloud-native architecture was handled brilliantly. We haven't had a single hour of downtime since.",
-    image: "https://api.dicebear.com/7.x/avataaars/svg?seed=Bilal Bhat",
-    name: "Bilal Bhat",
-    role: "IT Head, Kashmir Healthcare",
-  },
-  {
     text: "Professional, communicative, and technically brilliant. They built our mobile delivery app from scratch in just three months.",
     image: "https://api.dicebear.com/7.x/avataaars/svg?seed=Sameer Dar",
     name: "Sameer Dar",

@@ -3,8 +3,9 @@ import PageWrapper from "@/components/layout/PageWrapper";
 import { TextReveal, FadeIn } from "@/components/shared/Animations";
 
 export const metadata = {
-  title: "Privacy Protocol | Easyio Engineering",
-  description: "Our commitment to data sovereignty and cryptographic privacy. High-fidelity data protection for the modern enterprise.",
+  title: "Privacy Policy | Easyio Technologies",
+  description: "How Easyio Technologies collects, uses and protects your information.",
+  alternates: { canonical: "/privacy" },
   keywords: "easyio privacy, data protection srinagar, software legal jammu kashmir"
 };
 
@@ -62,8 +63,8 @@ export default function PrivacyPage() {
           <FadeIn>
              <div className="p-8 border border-zinc-100 dark:border-zinc-900 rounded-2xl flex flex-col md:flex-row justify-between items-center gap-8 italic">
                 <span className="text-zinc-400 uppercase font-black text-[10px] tracking-widest">Questions_on_Protocol?</span>
-                <a href="mailto:legal@easyiotech.com" className="text-xl font-black text-zinc-950 dark:text-white uppercase tracking-tighter hover:italic transition-all">
-                  legal@easyiotech.com
+                <a href="mailto:legal@easyio.tech" className="text-xl font-black text-zinc-950 dark:text-white uppercase tracking-tighter hover:italic transition-all">
+                  legal@easyio.tech
                 </a>
              </div>
           </FadeIn>

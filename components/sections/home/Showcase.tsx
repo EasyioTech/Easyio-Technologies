@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { PremiumHeading } from "@/components/shared/PremiumHeading";
 import Image from "next/image";
 import Link from "next/link";
+import type { Project } from "@/config/projects";
 import {
   Carousel,
   CarouselApi,
@@ -14,99 +15,7 @@ import {
   CarouselItem,
 } from "@/components/ui/carousel";
 
-interface Project {
-  id: string;
-  domain?: string;
-  liveUrl?: string;
-  title: string;
-  image: string;
-  tags: string[];
-  summary?: string;
-  metric?: string;
-  url?: string;
-}
-
-const FEATURED_PROJECTS: Project[] = [
-  {
-    id: "p-orupos",
-    domain: "orupos.in",
-    liveUrl: "https://orupos.in",
-    title: "OruPos — Restaurant POS & QR Contactless System",
-    summary: "Zero-subscription restaurant POS platform engineered with real-time table management, QR contactless ordering, kitchen KOTs, automated GST billing, and daily sales analytics.",
-    image: "/projects/orupos.jpg",
-    tags: ["Restaurant POS", "QR Ordering", "GST Billing"],
-    metric: "₹0 Monthly Fee",
-    url: "https://orupos.in",
-  },
-  {
-    id: "p-oruerp",
-    domain: "oruerp.com",
-    liveUrl: "https://oruerp.com",
-    title: "Oru ERP — Multi-Branch Enterprise ERP Platform",
-    summary: "High-throughput operational ERP engineered for apple cold storages, wholesale mandi traders, multi-branch distribution, and real-time ledger accounting across Kashmir & India.",
-    image: "/projects/oruerp.png",
-    tags: ["Enterprise ERP", "Supply Chain", "Mandi Software"],
-    metric: "₹1.4Cr/mo Volume",
-    url: "https://oruerp.com",
-  },
-  {
-    id: "p-orulabs",
-    domain: "orulabs.in",
-    liveUrl: "https://orulabs.in",
-    title: "OruLabs — Live Training & Virtual Classroom Platform",
-    summary: "Interactive real-time training platform for educators and institutions. Features sub-second WebRTC video, live engagement analytics, interactive whiteboards, and automated attendance.",
-    image: "/projects/orulabs.png",
-    tags: ["EdTech", "WebRTC", "Virtual Classrooms"],
-    metric: "14,000+ Learners",
-    url: "https://orulabs.in",
-  },
-  {
-    id: "p-getoru",
-    domain: "get-oru.com",
-    liveUrl: "https://get-oru.com",
-    title: "Oru — Multi-Tenant E-Commerce Storefront Engine",
-    summary: "Turnkey e-commerce platform empowering Kashmiri merchants, artisans, and retailers to launch high-conversion online stores with instant UPI/bank payouts, automated logistics, and zero coding.",
-    image: "/projects/get-oru.jpg",
-    tags: ["E-Commerce", "SaaS Platform", "UPI Payments"],
-    metric: "Sub-1s Page Speed",
-    url: "https://get-oru.com",
-  },
-  {
-    id: "p-archly",
-    domain: "archly.cloud",
-    liveUrl: "https://archly.cloud",
-    title: "Archly — Cloud Infrastructure & Microservices Engine",
-    summary: "Resilient cloud hosting and orchestration platform built for high-concurrency microservices, automated container failovers, multi-region routing, and zero-downtime CI/CD deployments.",
-    image: "/projects/archly.png",
-    tags: ["Cloud Infrastructure", "DevOps", "Microservices"],
-    metric: "99.99% Uptime SLA",
-    url: "https://archly.cloud",
-  },
-  {
-    id: "p-check402",
-    domain: "check402.com",
-    liveUrl: "https://check402.com",
-    title: "Check402 — HTTP 402 Payment & API Paywall Middleware",
-    summary: "High-security API monetization gateway enforcing cryptographic micropayments, HTTP 402 Payment Required protocols, dynamic token bucket rate-limiting, and fraud prevention.",
-    image: "/projects/check402.png",
-    tags: ["FinTech Security", "API Gateway", "Monetization"],
-    metric: "<12ms Edge Latency",
-    url: "https://check402.com",
-  },
-  {
-    id: "p-orutest",
-    domain: "orutest.site",
-    liveUrl: "https://orutest.site",
-    title: "OruTest — Distributed QA & Staging Sandbox",
-    summary: "Isolated cloud testing sandbox and automated QA suite for end-to-end regression testing, WebSocket stress-testing, and real-time load benchmarking before production deployment.",
-    image: "/projects/orutest.png",
-    tags: ["QA Automation", "Stress Testing", "DevTools"],
-    metric: "100% Automated Coverage",
-    url: "https://orutest.site",
-  },
-];
-
-export default function Showcase({ initialProjects = [] }: { initialProjects?: any[] }) {
+export default function Showcase({ projects }: { projects: Project[] }) {
   const [carouselApi, setCarouselApi] = useState<CarouselApi>();
   const [canScrollPrev, setCanScrollPrev] = useState(false);
   const [canScrollNext, setCanScrollNext] = useState(false);
@@ -116,23 +25,22 @@ export default function Showcase({ initialProjects = [] }: { initialProjects?: a
     setMounted(true);
   }, []);
 
-  const displayProjects = useMemo(() => {
-    // If database projects exist and have custom items, prefer them; otherwise show the complete official 7 projects
-    if (initialProjects && initialProjects.length >= 7) {
-      return initialProjects.map((p, idx) => ({
-        id: p.id || `p-${idx}`,
-        domain: p.domain || (p.link ? new URL(p.link).hostname : undefined),
-        liveUrl: p.link || p.url || `https://${p.domain}`,
+  const displayProjects = useMemo(
+    () =>
+      projects.map((p) => ({
+        id: p.slug,
+        slug: p.slug,
+        domain: p.link ? p.link.replace(/^https?:\/\/(www\.)?/, "").split("/")[0] : undefined,
+        liveUrl: p.link || `/case-studies/${p.slug}`,
+        url: p.link || `/case-studies/${p.slug}`,
         title: p.title,
-        summary: p.description || "Custom software solutions built to solve real-world business challenges.",
+        summary: p.description,
         image: p.image || "/projects/oruerp.png",
-        tags: Array.isArray(p.tags) && p.tags.length > 0 ? p.tags : ["Engineering"],
-        metric: p.metadata?.metric || "Production Live",
-        url: p.link || (p.slug ? `/case-studies/${p.slug}` : "/case-studies")
-      }));
-    }
-    return FEATURED_PROJECTS;
-  }, [initialProjects]);
+        tags: p.tags,
+        metric: p.metric,
+      })),
+    [projects]
+  );
 
   useEffect(() => {
     if (!carouselApi) return;
@@ -273,6 +181,12 @@ export default function Showcase({ initialProjects = [] }: { initialProjects?: a
                     </p>
                     
                     <div className="mt-auto pt-2">
+                      <Link
+                        href={`/case-studies/${project.slug}`}
+                        className="mb-3 inline-block text-xs font-bold uppercase tracking-widest text-emerald-700 hover:underline"
+                      >
+                        Read the case study<span className="sr-only">: {project.title}</span>
+                      </Link>
                       <a 
                         href={project.liveUrl || project.url}
                         target="_blank"

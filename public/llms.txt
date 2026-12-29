@@ -1,6 +1,6 @@
 # Easyio Technologies
 
-Easyio Technologies is a high-performance software engineering firm based in Srinagar, Kashmir. We specialize in mission-critical ERP systems, AI infrastructure, and sovereign software architecture.
+Easyio Technologies is a high-performance software engineering firm based in Sopore, Kashmir. We specialize in mission-critical ERP systems, AI infrastructure, and sovereign software architecture.
 
 ## Core Capabilities
 - **ERP Engineering**: High-throughput resource planning systems with millisecond latency.
