@@ -58,7 +58,7 @@ export default function Hero() {
                 </div>
                 <div>
                   <p className="text-[11px] font-medium text-zinc-500 uppercase tracking-wider">
-                    Trusted by 100+ clients
+                    Trusted by 40+ clients
                   </p>
                 </div>
               </div>
